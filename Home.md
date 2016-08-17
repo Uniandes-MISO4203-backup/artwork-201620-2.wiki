@@ -40,6 +40,10 @@
 # Objetivos Ciclo 1
 PENDIENTE
 
+# Plan global Ciclo 1
+Desarrollar los siguientes requerimientos:
+1. Buscar artista por nombre
+
 # Estrategia del proyecto
 # Riesgos
 1. Si el equipo no tiene un entendimiento suficiente sobre la arquitectura y las tecnologías del proyecto, entonces habrá retrasos, mala calidad en lo que se entrega y poca motivación del equipo.
