@@ -4,7 +4,11 @@
 
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
-|Carlos Felipe Agudelo Ospina      |cf.agudelo12           |       |
+|Adriana Marcela Osorio Fernández|am.osorio||
+|Carlos Felipe Agudelo Ospina|cf.agudelo12||
+|David Andrés Rojas Arias|||
+|Juan Camilo Beltrán Botero|jc.beltranb||
+|Luis Estebán Florez Salamanca|le.florez602||
 
 # Reglas de Funcionamiento del Grupo
 
