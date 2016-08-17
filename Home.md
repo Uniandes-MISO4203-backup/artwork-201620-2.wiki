@@ -48,6 +48,7 @@ PENDIENTE
 4. Si algún miembro del equipo no cumple con las tareas que le fueron asignadas, entonces el trabajo de todos será retrasado y se afectará la calidad del producto.
 5. Si la comunicación entre los miembros del equipo no es clara y directa, entonces habrán malentendidos que causarán desmotivación y entregas de mala calidad.
 6. Si no se verifica correctamente la calidad del código desarrollado, entonces se dificultará la integración continua y probablemente se encontrarán errores inesperados que afectarán la calidad del producto entregado.
+7. Si la diferencia entre las metodologías de trabajo de los integrantes del equipo es significativamente grande entonces se dificultará el trabajo en equipo y se dificultará consecuentemente la construcción de un producto de valor.
 
 # Estrategias de mitigación
 1. Se promoverá una actitud positiva frente a dudas que surjan en cuanto a la arquitectura, herramientas y las tecnologías del proyecto, estableciendo espacios donde los miembros del equipo puedan expresar sus dudas y posiblemente obtener respuestas dentro del mismo.
@@ -57,3 +58,4 @@ PENDIENTE
 5. Los compromisos grupales serán comunicados por un medio de comunicación instantánea que permita mantener registro de los mismos al alcance de todos los miembros del equipo.
 6. Al final de cada ciclo se realizará una actividad retrospectiva en la cual se analizarán posibles fallos de comunicación o trabajo en equipo que pudieron haberse tenido y se plantearán correcciones pertinentes.
 7. Se deberá respaldar toda pieza de funcionalidad incorporada al proyecto con pruebas unitarias correctamente aprobadas.
+8. Se buscará identificar constantemente que metodologías de trabajo son aquellas que permiten que los miembros del equipo presenten mejores resultados y se iterará a una siguiente metodología en caso tal de que alguna no de los resultados deseados.
