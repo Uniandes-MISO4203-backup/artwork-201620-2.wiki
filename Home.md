@@ -1,10 +1,10 @@
 # Proyecto: 
-## Grupo: 
+## Grupo: Froba
 ## Integrantes
 
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
-|      |           |       |
+|Carlos Felipe Agudelo Ospina      |cf.agudelo12           |       |
 
 # Reglas de Funcionamiento del Grupo
 
