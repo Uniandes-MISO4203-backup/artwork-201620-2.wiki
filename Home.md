@@ -6,7 +6,7 @@
 |------|-----------|-------|
 |Adriana Marcela Osorio Fernández|am.osorio||
 |Carlos Felipe Agudelo Ospina|cf.agudelo12||
-|David Andrés Rojas Arias|||
+|David Andrés Rojas Arias|da.rojas53||
 |Juan Camilo Beltrán Botero|jc.beltranb||
 |Luis Estebán Florez Salamanca|le.florez602||
 
