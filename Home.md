@@ -4,11 +4,11 @@
 
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
-|Adriana Marcela Osorio Fernández|am.osorio||
-|Carlos Felipe Agudelo Ospina|cf.agudelo12||
-|David Andrés Rojas Arias|da.rojas53||
-|Juan Camilo Beltrán Botero|jc.beltranb||
-|Luis Estebán Florez Salamanca|le.florez602||
+|Adriana Marcela Osorio Fernández|am.osorio|Desarrollador|
+|Carlos Felipe Agudelo Ospina|cf.agudelo12|Líder|
+|David Andrés Rojas Arias|da.rojas53|Desarrollador|
+|Juan Camilo Beltrán Botero|jc.beltranb|Desarrollador|
+|Luis Estebán Florez Salamanca|le.florez602|Desarrollador|
 
 # Reglas de Funcionamiento del Grupo
 
