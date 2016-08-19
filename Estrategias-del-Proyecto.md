@@ -17,3 +17,10 @@
 6. Al final de cada ciclo se realizará una actividad retrospectiva en la cual se analizarán posibles fallos de comunicación o trabajo en equipo que pudieron haberse tenido y se plantearán correcciones pertinentes.
 7. Se deberá respaldar toda pieza de funcionalidad incorporada al proyecto con pruebas unitarias correctamente aprobadas.
 8. Se buscará identificar constantemente que metodologías de trabajo son aquellas que permiten que los miembros del equipo presenten mejores resultados y se iterará a una siguiente metodología en caso tal de que alguna no de los resultados deseados.
+
+
+#Arquitectura del proyecto
+
+#Calidad del código actual
+
+#Plan Global
