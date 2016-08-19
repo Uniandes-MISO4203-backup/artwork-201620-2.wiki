@@ -38,11 +38,11 @@
 2. Cada miembro del equipo debe dar constancia del correcto funcionamiento de su código.
 
 # Objetivos del Grupo para el Ciclo 1
-1.Lograr un entendimiento del enunciado del proyecto.
-2.Lograr un entendimiento de la aplicación actual.
-3.Lograr un entendimiento del trabajo faltante para completar lo actual con respecto a las expectativas del cliente.
-4.Tener claridad sobre los riesgos del proyecto y haber discutido y definido planes de mitigación.
-5.Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
+1. Lograr un entendimiento del enunciado del proyecto.
+2. Lograr un entendimiento de la aplicación actual.
+3. Lograr un entendimiento del trabajo faltante para completar lo actual con respecto a las expectativas del cliente.
+4. Tener claridad sobre los riesgos del proyecto y haber discutido y definido planes de mitigación.
+5. Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
 
 
 #Objetivos individuales para el Ciclo 1
