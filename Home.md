@@ -39,6 +39,10 @@
 
 # Objetivos Ciclo 1
 PENDIENTE
+## Metricas para medir el cumplimiento de los objetivos:
+1. Numero de issues en sonar del codigo agregado.
+2. Porcentaje de cubrimiento de las pruebas.
+3. Evaluacion cualitativa hecha por el grupo. 
 
 # Plan global Ciclo 1
 Desarrollar los siguientes requerimientos:
