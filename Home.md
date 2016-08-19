@@ -59,7 +59,7 @@
 3. Se medirá la participación de cada integrante en la construcción de la aplicación, con base a la cantidad de commit que realice en el repositorio de Git.
 4. Se validará la calidad del trabajo de cada integrante con base al numero de issues encontradas en sonar del código agregado.
 5. Se medirá la funcionalidad del código agregado por cada participante con base al porcentaje de cubrimiento de las pruebas unitarias y selenio.
-6. Se usará TeamWork para validar el porcentaje de participación de un integrante del equipo en diferentes tareas del proyecto. Para esto se contaran la cantidad de tareas realizadas, el tipo de tarea y el cumplimiento de las entregas y finalización de las actividades.
+6. Se usará TeamWork para validar el porcentaje de participación de un integrante del equipo en diferentes tareas del proyecto. Para esto se contaran la cantidad de tareas realizadas, el tipo de tarea y el cumplimiento de las fechas de entrega.
 
 # Plan global Ciclo 1
 Desarrollar los siguientes requerimientos:  
