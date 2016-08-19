@@ -46,7 +46,7 @@ PENDIENTE
 
 # Plan global Ciclo 1
 Desarrollar los siguientes requerimientos:  
-1. Buscar artista por nombre
+1. Buscar artista por nombre  
 2. Agregar el atributo age al cliente  
 
 # Estrategia del proyecto
