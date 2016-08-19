@@ -37,8 +37,32 @@
 1. No subir código con errores al master.  
 2. Cada miembro del equipo debe dar constancia del correcto funcionamiento de su código.
 
-# Objetivos Ciclo 1
-PENDIENTE
+# Objetivos del Grupo para el Ciclo 1
+1.Lograr un entendimiento del enunciado del proyecto
+2.Lograr un entendimiento de la aplicación actual
+3.Lograr un entendimiento del trabajo faltante para completar lo actual con respecto a las expectativas del cliente.
+4.Tener claridad sobre los riesgos del proyecto y haber discutido y definido planes de mitigación.
+5.Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
+
+
+#Objetivos individuales para el Ciclo 1
+1. Cada miembro sea parte de un equipo de trabajo y haya participado en la definición y haya aceptado las reglas de funcionamiento del grupo. 
+2. Cada miembro haya participado en el análisis del estado actual de la aplicación y en la construcción de:
+Dashboard de Sonar y análisis de los resultados de las métricas
+Entendimiento de la Arquitectura de la aplicación
+Entendimiento de las Tecnologías utilizadas
+Proceso de integración continua utilizando github, travis y sonar
+Caracterización y priorización de los requerimientos
+Implementación de al menos un requerimiento de los propuestos.
+3. Haya participado con el equipo en la construcción de una estrategia para el proyecto, esto es:
+4. Alcance de cada ciclo basado en una estimación inicial y en el estado actual del proyecto
+5. Identificación de riesgos y planes de mitigación
+Roles y responsabilidades
+
+
+
+
+
 ## Metricas para medir el cumplimiento de los objetivos:
 1. Numero de issues en sonar del codigo agregado.
 2. Porcentaje de cubrimiento de las pruebas.
