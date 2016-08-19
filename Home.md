@@ -18,7 +18,7 @@
 2. Asistir a las reuniones pactadas
 3. Estar pendiente de las comunicaciones del grupo y participar.
 
-# Reglas de disponibinilidad
+# Reglas de disponibilidad
 
 1. Las reuniones grupales se podrán realizar los viernes a partir de las 7:30 p.m, o los sábados y domingos a una hora acordada por el grupo (en preferencia la mañana).
 2. Solo se cancelará una reunión en caso de que todos los miembros estén de acuerdo con esto.
@@ -60,6 +60,8 @@
 4. Se validará la calidad del trabajo de cada integrante con base al numero de issues encontradas en sonar del código agregado.
 5. Se medirá la funcionalidad del código agregado por cada participante con base al porcentaje de cubrimiento de las pruebas unitarias y selenio.
 6. Se usará TeamWork para validar el porcentaje de participación de un integrante del equipo en diferentes tareas del proyecto. Para esto se contaran la cantidad de tareas realizadas, el tipo de tarea y el cumplimiento de las fechas de entrega.
+7. Un integrante del grupo, planteará los riesgos encontrados y la forma de mitigarlos, ademas se socializará las estrategias encontradas al resto del grupo y cada integrante deberá realizar una retro-alimentación referente a los riesgos y la forma de mitigarlos. Al final se hará un evaluación cualitativa a cada integrante.
+
 
 # Plan global Ciclo 1
 Desarrollar los siguientes requerimientos:  
