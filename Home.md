@@ -11,19 +11,6 @@
 |Luis Estebán Florez Salamanca|le.florez602|Desarrollador|
 
 
-# Objetivos del Grupo para el Ciclo 1
-1. El grupo debe tener claro el enunciado del proyecto y el funcionamiento de la aplicación actual.
-2. El grupo debe identificar el trabajo faltante, que se debe realizar para cumplir con las expectativas del cliente.
-3. Tener claridad sobre los riesgos del proyecto y definir planes de mitigación.
-4. Organizar el grupo y entre todos definir las reglas de trabajo del equipo.
-
-
-#Objetivos individuales para el Ciclo 1
-1. Cada miembro del equipo debe participar en la definición de reglas de funcionamiento del grupo. 
-2. Cada miembro debe participar en el analisis y construcción de la aplicación.
-3. Cada miembro del grupo debe haber aportado estrategias para la implementación del proyecto.
-4. Cada miembro del equipo debe tener claro el rol que desempeña en el proyecto y las responsabilidades que debe asumir.
-
 
 # Reglas de Funcionamiento del Grupo
 
@@ -51,6 +38,20 @@
 # Reglas de calidad de trabajo
 1. No subir código con errores al master.  
 2. Cada miembro del equipo debe dar constancia del correcto funcionamiento de su código.
+
+# Objetivos del Grupo para el Ciclo 1
+1. El grupo debe tener claro el enunciado del proyecto y el funcionamiento de la aplicación actual.
+2. El grupo debe identificar el trabajo faltante, que se debe realizar para cumplir con las expectativas del cliente.
+3. Tener claridad sobre los riesgos del proyecto y definir planes de mitigación.
+4. Organizar el grupo y entre todos definir las reglas de trabajo del equipo.
+
+
+#Objetivos individuales para el Ciclo 1
+1. Cada miembro del equipo debe participar en la definición de reglas de funcionamiento del grupo. 
+2. Cada miembro debe participar en el analisis y construcción de la aplicación.
+3. Cada miembro del grupo debe haber aportado estrategias para la implementación del proyecto.
+4. Cada miembro del equipo debe tener claro el rol que desempeña en el proyecto y las responsabilidades que debe asumir.
+
 
 ## Metricas para medir el cumplimiento de los objetivos:
 1. Numero de issues en sonar del codigo agregado.
