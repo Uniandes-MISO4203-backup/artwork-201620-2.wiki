@@ -34,7 +34,7 @@
 6. No se crearán más branches en GitHub, todo push deberá ser hecho al branch master.
 
 # Reglas de calidad de trabajo
-1. No subir código con errores al master.
+1. No subir código con errores al master.  
 2. Cada miembro del equipo debe dar constancia del correcto funcionamiento de su código.
 
 # Objetivos Ciclo 1
