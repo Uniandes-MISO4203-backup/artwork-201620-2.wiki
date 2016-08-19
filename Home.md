@@ -61,9 +61,3 @@
 5. Se medirá la funcionalidad del código agregado por cada participante con base al porcentaje de cubrimiento de las pruebas unitarias y selenio.
 6. Se usará TeamWork para validar el porcentaje de participación de un integrante del equipo en diferentes tareas del proyecto. Para esto se contaran la cantidad de tareas realizadas, el tipo de tarea y el cumplimiento de las fechas de entrega.
 7. Un integrante del grupo planteará los riesgos encontrados y la forma de mitigarlos, ademas se socializarán estas estrategias al resto del grupo y cada integrante deberá realizar una retro-alimentación referente a los riesgos y la forma de mitigarlos. Al final se hará un evaluación cualitativa a cada integrante.
-
-
-# Plan global Ciclo 1
-Desarrollar los siguientes requerimientos:  
-1. Buscar artista por nombre  
-2. Agregar el atributo age al cliente  
