@@ -6,7 +6,7 @@
 |R002 Create an account|Implementado |  | |
 |R003 View artist profile|Implementado |  | |
 |R004 Edit artist profile|Implementado |  | |
-|R005 Create artwork|Implementado | Adriana Marcela Osorio | No se documenta la validación del usuario con Rol de artista para que pueda crear una obra de arte |19/08/2016
+|R005 Create artwork|Implementado | Adriana Marcela Osorio | No se documenta la validación del rol usuario, que debe ser Artistas, para que pueda crear una obra de arte |19/08/2016
 |R006 Edit artwork|Implementado |  | |
 |R007 Delete artwork|Implementado |  | |
 |R008 View detail artwork|Implementado |  | |
