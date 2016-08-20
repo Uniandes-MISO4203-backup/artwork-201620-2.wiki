@@ -25,6 +25,8 @@ PENDIENTE SUBIR DIAGRAMAS
 #Calidad del código actual
 El proyecto en sonar lo nombramos “artwork”, obtuvimos el siguiente resultado como resumen del análisis del código fuente inicial.
 
+![sonar artwork](https://github.com/jcbeltranb/img/blob/master/im1.PNG)
+
 Con solo la información mostrada en el resumen de los resultados, podríamos concluir que el código fuente en análisis cumple parcialmente con los requerimientos mínimos de calidad, la métrica “Quality Gate” que determina si sobre el código fuente se detectaron problemas críticos que podrían comprometer su salida a producción, fue el nivel medio “Warning”.
 
 ## Métrica – Reliability
@@ -61,6 +63,7 @@ Con solo la información mostrada en el resumen de los resultados, podríamos co
 ## Deuda Técnica
 * Entendiendo como deuda técnica: el costo creciente en días a pagar por haber implementado un código pobre, el valor calculado por SonarQueb utilizando el método Squale es 6 días, que corresponde a la suma de la deuda técnica cada uno de los Issues.
 
+![deuda técnica](https://github.com/jcbeltranb/img/blob/master/im2.PNG)
 
 #Plan Global
 PENDIENTE DEFINIR PLAN GLOBAL, DESPUES DE HABER DEFINIDO LOS REQUERIMIENTOS DEL CICLO1
