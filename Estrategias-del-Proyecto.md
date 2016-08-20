@@ -23,7 +23,42 @@
 PENDIENTE SUBIR DIAGRAMAS
 
 #Calidad del código actual
-PENDIENTE SUBIR ANALISIS DE SONAR
+El proyecto en sonar lo nombramos “artwork”, obtuvimos el siguiente resultado como resumen del análisis del código fuente inicial.
+
+Con solo la información mostrada en el resumen de los resultados, podríamos concluir que el código fuente en análisis cumple parcialmente con los requerimientos mínimos de calidad, la métrica “Quality Gate” que determina si sobre el código fuente se detectaron problemas críticos que podrían comprometer su salida a producción, fue el nivel medio “Warning”.
+
+## Métrica – Reliability
+* Esta métrica corresponde a la confiabilidad del código y está basada en los tipos de errores (bugs) encontrados en el código.
+* No se encontró ningún error por lo que la calificación fue la más alta, tipo A.
+
+## Métrica – Security
+* Esta métrica corresponde a que tan vulnerable es el código a ataques de seguridad comprometiendo la información y su disponibilidad.
+* Se encontraron 38 vulnerabilidades críticas (que deben ser solucionados lo antes posible), por lo que se obtuvo la una calificación baja D. El tiempo estimado para subir la calificación es aproximadamente 7 horas. Todas las 38 vulnerabilidades corresponden al mismo tipo “Use a logger to log this exception”, lo cual sugiere hacer manejo adecuado de las excepciones utilizando un mecanismo de registro o traza.
+
+## Métrica – Maintainability
+* Esta métrica corresponde a la facilidad con que el código puede modificarse para incluir nueva funcionalidad, modificar la ya existente, depurar errores, o mejorar el rendimiento
+* Se encontraron 277 “Code Smells”, o síntomas de problemas de código, 40 críticas, 78 altas y 159 bajas. Aunque el número de incidentes es alto, no son determinantes para dar una calificación baja, por el contrario, esta métrica da una calificación A. La mejor
+
+## Métrica – Duplications
+* Esta métrica indica el porcentaje de código duplicado que podría evitarse la crear métodos o clases que lo incluyan.
+* Se determinó que existe un 13% de código duplicado, en 115 bloques, 1,690 líneas y 55 archivos. No es un mal resultado, pero definitivamente se podría mejorar, lo cual ayudaría en gran medida su mantenibilidad.
+
+## Métrica – Size
+* Esta métrica es simplemente una estadística del tamaño del código fuente analizado, incluye líneas de código, líneas físicas, métodos, clases, archivos, directorios y palabras claves del lenguaje.
+* El resultado es: 
+    * 12,377 Líneas físicas
+    * 5,942 Líneas con código fuente
+    * 1,923 palabras claves del lenguaje
+    * 537 Métodos o funciones
+    * 102 Clases
+    * 104 Archivos
+    * 20 Directorios
+
+## Métrica – Complexity
+* Esta métrica determina la complejidad ciclomática del código fuente dada por el análisis del número de caminos independientes dentro de un fragmento de código. El valor es calculado por cada función y su mínimo valor es 1, entre mas alto el valor más complejo el código de entender.
+* Partiendo del hecho que el valor 1 es el mínimo por método, el resultado obtenido de 1.3 es muy bueno, lo que indica un código simple fácil de seguir.
+
+
 
 #Plan Global
 PENDIENTE DEFINIR PLAN GLOBAL, DESPUES DE HABER DEFINIDO LOS REQUERIMIENTOS DEL CICLO1
