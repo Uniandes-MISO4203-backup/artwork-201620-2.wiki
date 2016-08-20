@@ -58,6 +58,8 @@ Con solo la información mostrada en el resumen de los resultados, podríamos co
 * Esta métrica determina la complejidad ciclomática del código fuente dada por el análisis del número de caminos independientes dentro de un fragmento de código. El valor es calculado por cada función y su mínimo valor es 1, entre mas alto el valor más complejo el código de entender.
 * Partiendo del hecho que el valor 1 es el mínimo por método, el resultado obtenido de 1.3 es muy bueno, lo que indica un código simple fácil de seguir.
 
+## Deuda Técnica
+* Entendiendo como deuda técnica: el costo creciente en días a pagar por haber implementado un código pobre, el valor calculado por SonarQueb utilizando el método Squale es 6 días, que corresponde a la suma de la deuda técnica cada uno de los Issues.
 
 
 #Plan Global
