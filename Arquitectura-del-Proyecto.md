@@ -17,6 +17,8 @@ En la aplicación hay dos tipos de componentes:
 # Vista de Información
 ![](https://github.com/le99/gestionImages/blob/master/Datos.png)
 
+Contiene los conceptos de un marketplace de arte, hay varios Artworks, hay Items que representan una instancia particular de un Artwork y son de un tipo particular de Product. Cada Artwork pertenece a un Category y fue hecha por un Artist. Por ultimo un Client tiene un wishlist con los Items que desearía tener.
+
 # Vista de despliegue
 
 ![](https://github.com/le99/gestionImages/blob/master/despliegue.jpg)
