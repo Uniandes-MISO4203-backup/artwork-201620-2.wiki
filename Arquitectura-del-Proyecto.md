@@ -23,6 +23,8 @@ Contiene los conceptos de un marketplace de arte, hay varios Artworks, hay Items
 
 ![](https://github.com/le99/gestionImages/blob/master/Deploy2.png)
 
+La aplicación usa una base de datos postgres donde se guardan la mayoría de los datos excepto la información de los usuarios que se guardan en un servicio externo de autenticación y autorización, Stormpath. Hay un servidor de aplicación donde está la lógica y los servicios REST, la interfaz grafica se despliegue en el browser del cliente, es una SPA (Single Page Application) escrita en Angular.
+
 # Vista de desarrollo
 
 ![](https://github.com/le99/gestionImages/blob/master/Desarrollo.png)
