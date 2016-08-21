@@ -3,6 +3,12 @@
 ![](https://github.com/le99/gestionImages/blob/master/VistaFuncional.png)
 
 
+La aplicación esta dividida en las siguientes tres capas:
+* **FrontEnd**: hecha en HTML5, Angular 1.4 y Bootstrap 3.5.
+* **Servicios**: capa que implementa los servicios REST usando JAX-RS.
+* **Backend**: lógica y persistencia de la aplicación usando EJBs y JPA.
+
+
 # Vista de despliegue
 
 ![](https://github.com/le99/gestionImages/blob/master/despliegue.jpg)
