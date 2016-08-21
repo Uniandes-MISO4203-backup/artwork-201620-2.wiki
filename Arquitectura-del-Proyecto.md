@@ -8,6 +8,7 @@ La aplicación esta dividida en las siguientes tres capas:
 * **Servicios**: capa que implementa los servicios REST usando JAX-RS.
 * **Backend**: lógica y persistencia de la aplicación usando EJBs y JPA.
 
+![](https://github.com/le99/gestionImages/blob/master/componentes_reutilizacion.png)
 
 # Vista de despliegue
 
@@ -22,3 +23,6 @@ La aplicación esta dividida en las siguientes tres capas:
 * **Artwork.api**: Maven web application,  con los servicios REST y el Frontend de la aplicación escrita en Angular. Contiene las pruebas de Selenium.
 
 * **Artwork.logic**: Maven java application, con los EJB y la persistencia con JPA.  Contiene las pruebas en JUnit.
+
+# Vista de Información
+![](https://github.com/le99/gestionImages/blob/master/Datos.png)
