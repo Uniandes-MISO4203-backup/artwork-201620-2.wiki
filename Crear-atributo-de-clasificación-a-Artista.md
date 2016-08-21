@@ -1,0 +1,1 @@
+Permitir a los compradores calificar las obras de los artistas para permitir a los potenciales compradores tener un idea del trabajo en general de los artistas.
