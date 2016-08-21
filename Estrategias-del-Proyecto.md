@@ -20,7 +20,7 @@
 
 
 #Arquitectura del proyecto
-PENDIENTE SUBIR DIAGRAMAS
+[Arquitectura del Proyecto](Arquitectura del proyecto)
 
 #Calidad del código actual
 El proyecto en sonar lo nombramos “artwork”, obtuvimos el siguiente resultado como resumen del análisis del código fuente inicial.
