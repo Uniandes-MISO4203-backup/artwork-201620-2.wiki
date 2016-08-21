@@ -21,7 +21,7 @@ Contiene los conceptos de un marketplace de arte, hay varios Artworks, hay Items
 
 # Vista de despliegue
 
-![](https://github.com/le99/gestionImages/blob/master/despliegue.jpg)
+![](https://github.com/le99/gestionImages/blob/master/Deploy2.png)
 
 # Vista de desarrollo
 
