@@ -10,6 +10,10 @@ La aplicación esta dividida en las siguientes tres capas:
 
 ![](https://github.com/le99/gestionImages/blob/master/componentes_reutilizacion.png)
 
+
+# Vista de Información
+![](https://github.com/le99/gestionImages/blob/master/Datos.png)
+
 # Vista de despliegue
 
 ![](https://github.com/le99/gestionImages/blob/master/despliegue.jpg)
@@ -23,6 +27,3 @@ La aplicación esta dividida en las siguientes tres capas:
 * **Artwork.api**: Maven web application,  con los servicios REST y el Frontend de la aplicación escrita en Angular. Contiene las pruebas de Selenium.
 
 * **Artwork.logic**: Maven java application, con los EJB y la persistencia con JPA.  Contiene las pruebas en JUnit.
-
-# Vista de Información
-![](https://github.com/le99/gestionImages/blob/master/Datos.png)
