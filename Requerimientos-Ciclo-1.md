@@ -10,3 +10,6 @@ Responsable: Adriana Marcela Osorio Fernandez
 ## Adicionar una nueva entidad con relación composición:
 Descripción : agregar una entidad llamada "Review" la cual debe estar relacionada con la entidad "Artwork" que contendrá los comentarios(reviews) sobre las obras de arte
 Responsable : Juan Camilo
+## Adicionar atributo "score" a objeto artista"
+Descripción: agregar atributo "score" a objeto artista, para que los clientes puedan calificar el trabajo de los artistas, de esta forma los artistas tendrán una calificación general de su trabajo.
+Responsable: David Andrés Rojas Arias
