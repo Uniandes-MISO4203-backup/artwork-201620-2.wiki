@@ -9,6 +9,9 @@ La aplicación esta dividida en las siguientes tres capas:
 * **Backend**: lógica y persistencia de la aplicación usando EJBs y JPA.
 
 ![](https://github.com/le99/gestionImages/blob/master/componentes_reutilizacion.png)
+En la aplicación hay dos tipos de componentes:
+* **Autenticacion**: componentes dedicados a la autenticación y autorización, usa la libreria csw-ng-Crud.
+* **CRUD**: demás componentes, usan la librería ng-crud.
 
 
 # Vista de Información
