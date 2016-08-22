@@ -15,3 +15,4 @@
 * [R013 Add items to wishList](R013 Add items to wishList)
 * [R014 Delete items to wishList](R014 Delete items to wishList)
 * [R015 Get wishList](R015 Get wishList)
+* [R015 Search artist](R015 Search artist)
