@@ -2,9 +2,9 @@
 
 |Req |Estado | Revisado por| Comentarios | Fecha|
 |---------|--------|------------|------|------|
-|R001 Login|Implementado|  |  | |
-|R002 Create an account|Implementado |  | |
-|R003 View artist profile|Implementado |  | |
+|R001 Login|Implementado|Carlos Felipe Agudelo|Los mensajes de error mostrados al usuario son por defecto de StormPath, y se acumulan el número de veces que se cometa el error|21/08/2016|
+|R002 Create an account|Implementado |Carlos Felipe Agudelo|El mensaje de error aparece antes de intentar la creación de la cuenta. La asignación de permisos en StormPath es incorrecta|21/08/2016|
+|R003 View artist profile|Implementado |Carlos Felipe Agudelo| |21/08/2016|
 |R004 Edit artist profile|Implementado |  | |
 |R005 Create artwork|Implementado | Adriana Marcela Osorio | No se realiza la validación del rol del usuario, que debe ser Artistas, para que pueda crear una obra de arte. Al menos no se encuentra definido en el CU |19/08/2016
 |R006 Edit artwork|Implementado |  | |
