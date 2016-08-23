@@ -64,6 +64,3 @@ Con solo la información mostrada en el resumen de los resultados, podríamos co
 * Entendiendo como deuda técnica: el costo creciente en días a pagar por haber implementado un código pobre, el valor calculado por SonarQueb utilizando el método Squale es 6 días, que corresponde a la suma de la deuda técnica cada uno de los Issues.
 
 ![deuda técnica](https://github.com/jcbeltranb/img/blob/master/im2.PNG)
-
-#Plan Global
-PENDIENTE DEFINIR PLAN GLOBAL, DESPUES DE HABER DEFINIDO LOS REQUERIMIENTOS DEL CICLO1
