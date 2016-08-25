@@ -4,8 +4,8 @@ Desarrollar los siguientes requerimientos:
 Descripción: Se permite a un usuario buscar un artista por su nombre.
 Responsable: Carlos Felipe Agudelo Ospina
 ## Agregar el atributo age al cliente
-## Adicionar una nueva entidad con relación simple:
-Descripción: Crear la nueva entidad "Nacionalidad" de relación simple con la entidad Artista, haciendo cambios en el proyecto front para adicionar un nuevo formulario y realizando cambios en el proyecto backend para persistirlo.<br>
+## Adicionar nacionalidad al artista:
+Descripción: Crear la nueva entidad "Nacionalidad" de relación simple con la entidad Artista, haciendo cambios en el proyecto front para adicionar el nuevo modulo "Nationality" y crear los servicios rest. Ademas de cambios en el proyecto backend para incluir la logica de persitencia a la DB.<br>
 Responsable: Adriana Marcela Osorio Fernandez
 ## Adicionar una nueva entidad con relación composición:
 Descripción : agregar una entidad llamada "CreditCard" la cual debe estar relacionada con la entidad "Client" que contendrá la información de la tarjeta de crédito del usuario
