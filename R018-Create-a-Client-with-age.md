@@ -1,18 +1,13 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R018 |
-|Nombre caso de uso:| Add Age to Client |
+|Nombre caso de uso:| Create a Client with age |
 |Autor: | Luis Florez |
 |Actor:| Admin |
-|Resumen:| 1. El actor puede ver/crear/editar/eliminar/listar clientes que tienen el atributo age|
+|Resumen:| 1. El actor crea un client en la aplicación|
 |Precondición: | El usuario debe estar autenticado en la aplicación |
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
-|                        | 2. El usuario selecciona la opción Nationality en la aplicación. |
-|                        | 3. El usuario presiona el botón crear|
-|                        | 4. El usuario escribe el nombre y la descripción de la nacionalidad y da clic en guardar. |
-|                        | 5. El sistema muestra el detalle de la nacionalidad creada. |
-|                        | 6. El usuario presiona el boton Editar. |
-|                        | 7. El usuario presiona el boton Eliminar. |
-|                        | 8. El usuario crea un artista seleccionando la nacionalidad de la lista desplegada. El actor presiona el botón gurdar|
-|Postcondición:| Se muestran las nacionalidades registradas en el sistema|
+|Curso básico de eventos:| 1. El usuario selecciona la opción de Create client el formulario de registro se despliega. |
+|                        | 2. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
+|                        | 3. Se crea el cliente|
+|Postcondición:| El nuevo cliente es accesible en la lista de clientes|
 |Caminos de excepción: |  |
