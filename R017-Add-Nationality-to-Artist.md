@@ -10,6 +10,10 @@
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. El usuario selecciona la opción Nationality en la aplicación. |
 |                        | 3. El usuario presiona el botón crear|
-|                        | 3. El usuario escribe el nombre y la descripción de la nacionalidad y da clic en guardar. |
+|                        | 4. El usuario escribe el nombre y la descripción de la nacionalidad y da clic en guardar. |
+|                        | 5. El sistema muestra el detalle de la nacionalidad creada. |
+|                        | 6. El usuario presiona el boton Editar. |
+|                        | 7. El usuario presiona el boton Eliminar. |
+|                        | 7. El usuario crea un artista seleccionando la nacionalidad de la lista desplegada. El actor presiona el botón gurdar|
 |Postcondición:| Se filtra la lista de artistas a partir del nombre|
 |Caminos de excepción: |  |
