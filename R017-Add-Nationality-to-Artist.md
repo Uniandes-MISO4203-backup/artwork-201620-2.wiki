@@ -14,6 +14,6 @@
 |                        | 5. El sistema muestra el detalle de la nacionalidad creada. |
 |                        | 6. El usuario presiona el boton Editar. |
 |                        | 7. El usuario presiona el boton Eliminar. |
-|                        | 7. El usuario crea un artista seleccionando la nacionalidad de la lista desplegada. El actor presiona el botón gurdar|
+|                        | 8. El usuario crea un artista seleccionando la nacionalidad de la lista desplegada. El actor presiona el botón gurdar|
 |Postcondición:| Se muestran las nacionalidades registradas en el sistema|
 |Caminos de excepción: |  |
