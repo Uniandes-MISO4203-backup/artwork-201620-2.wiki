@@ -1,8 +1,8 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R016 |
-|Nombre caso de uso:| Search artist |
-|Autor: | Carlos Felipe Agudelo |
+|Id caso de uso:| R017 |
+|Nombre caso de uso:| Add Nationality to Artist |
+|Autor: | Adriana Marcela Osorio Fernandez |
 |Actor:| Admin |
 |Resumen:| El actor puede buscar un artista por su nombre en la aplicación|
 |Precondición: | El usuario debe estar autenticado en la aplicación |
