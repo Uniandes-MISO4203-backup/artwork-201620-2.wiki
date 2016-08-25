@@ -4,7 +4,8 @@
 |Nombre caso de uso:| Add Nationality to Artist |
 |Autor: | Adriana Marcela Osorio Fernandez |
 |Actor:| Admin |
-|Resumen:| El actor puede ver/crear/editar/eliminar/listar nacionalidades dentro de la aplicación <br> Ademas el actor puede asignar una nacionalidad del artista|
+|Resumen:| 1. El actor puede ver/crear/editar/eliminar/listar nacionalidades dentro de la aplicación|
+|2. |el actor puede asignar una nacionalidad del artista|
 |Precondición: | El usuario debe estar autenticado en la aplicación |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. El usuario selecciona la opción Artist en la aplicación. |
