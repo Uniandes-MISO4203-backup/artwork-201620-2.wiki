@@ -18,3 +18,4 @@
 |R014 Delete items to wishList|Implementado |  | |
 |R015 Get wishList|Implementado |  | |
 |R016 Search artist|Implementado|Carlos Felipe Agudelo||25/08/2016|
+|R018 Add age to Client|Implementado|Luis Florez||26/08/2016|
