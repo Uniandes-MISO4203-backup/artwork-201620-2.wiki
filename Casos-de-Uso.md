@@ -18,3 +18,4 @@
 * [R016 Search artist](R016 Search artist)
 * [R017 Add Nationality to Artist](R017 Add Nationality to Artist)
 * [R018 Create a Client with age](R018 Create a Client with age)
+* [R019 Add credit card to client](R019 Add credit card to client)
