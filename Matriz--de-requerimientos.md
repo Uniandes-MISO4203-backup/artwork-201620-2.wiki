@@ -17,4 +17,4 @@
 |R013 Add items to wishList|Implementado |  | |
 |R014 Delete items to wishList|Implementado |  | |
 |R015 Get wishList|Implementado |  | |
-|R016 Search artist|Implementado|Carlos Felipe Agudelo||
+|R016 Search artist|Implementado|Carlos Felipe Agudelo||25/08/2016|
