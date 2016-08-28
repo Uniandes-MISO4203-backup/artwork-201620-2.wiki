@@ -11,8 +11,8 @@
 |R007 Delete artwork|NO Implementado | Luis Florez | Al menos en la interfaz grafica no esta implementado | 20/08/2016
 |R008 View detail artwork|NO Implementado | Luis Florez | Al menos en la interfaz grafica no esta implementado |20/08/2016
 |R009 Create category|NO Implementado | Luis Florez | Al menos en la interfaz grafica no esta implementado |20/08/2016
-|R010 Delete category|Implementado | Juan Beltran | No valida si la categoria es padre de otra al borrar, genera error 500 an intentar borrar una categoria que es padre de otra |27/08/2016|
-|R011 View detailcategory|Implementado | Juan Beltran | En el detalle el rotulo de la catagoria padre aparece sin espacio entre las dos palabras "ParentCategory" |27/08/2016|
+|R010 Delete category|Implementado | Juan Beltran | No valida si la categoria es padre de otra al borrar, genera error 500 al intentar borrar una categoria que es padre de otra |27/08/2016|
+|R011 View detailcategory|Implementado | Juan Beltran | El rotulo de la categoria padre aparece sin espacio entre las dos palabras "ParentCategory" |27/08/2016|
 |R012 Edit category|Implementado | Juan Beltran | No es posible eliminar el padre de una categoria. Permite seleccionase a si misma como su padre |27/08/2016|
 |R013 Add items to wishList|Implementado |  | |
 |R014 Delete items to wishList|Implementado |  | |
