@@ -1,26 +1,26 @@
 # Matriz de requerimientos 
 
-|Req |Estado | Revisado por| Comentarios | Fecha|
+|Req |Estado | Dueño |Revisado por| Comentarios | Fecha|
 |---------|--------|------------|------|------|
-|R001 Login|Implementado|Carlos Felipe Agudelo|Los mensajes de error mostrados al usuario son por defecto de StormPath, y se acumulan el número de veces que se cometa el error|21/08/2016|
-|R002 Create an account|Implementado |Carlos Felipe Agudelo|El mensaje de error aparece antes de intentar la creación de la cuenta. La asignación de permisos en StormPath es incorrecta|21/08/2016|
-|R003 View artist profile|Implementado |Carlos Felipe Agudelo| |21/08/2016|
-|R004 Edit artist profile|Implementado | Adriana Marcela Osorio | |23/08/016
-|R005 Create artwork|Implementado | Adriana Marcela Osorio | No se realiza la validación del rol del usuario, que debe ser Artistas, para que pueda crear una obra de arte. Al menos no se encuentra definido en el CU |19/08/2016
-|R006 Edit artwork|Implementado | Adriana Marcela Osorio | |23/08/016
-|R007 Delete artwork|NO Implementado | Luis Florez | Al menos en la interfaz grafica no esta implementado | 20/08/2016
-|R008 View detail artwork|NO Implementado | Luis Florez | Al menos en la interfaz grafica no esta implementado |20/08/2016
-|R009 Create category|NO Implementado | Luis Florez | Al menos en la interfaz grafica no esta implementado |20/08/2016
-|R010 Delete category|Implementado | Juan Beltran | No valida si la categoria es padre de otra al borrar, genera error 500 al intentar borrar una categoria que es padre de otra |27/08/2016|
-|R011 View detailcategory|Implementado | Juan Beltran | El rotulo de la categoria padre aparece sin espacio entre las dos palabras "ParentCategory" |27/08/2016|
-|R012 Edit category|Implementado | Juan Beltran | No es posible eliminar el padre de una categoria. Permite seleccionase a si misma como su padre |27/08/2016|
-|R013 Add items to wishList|Implementado |  | |
-|R014 Delete items to wishList|Implementado |  | |
-|R015 Get wishList|Implementado |  | |
-|R016 Search artist|Implementado|Carlos Felipe Agudelo||25/08/2016|
-|R017 Add nationality to artist|Implementado|Adriana Marcela Osorio F.||24/08/2016|
-|R018 Add age to Client|Implementado|Luis Florez||26/08/2016|
-|R019 Add Credit Cards to Client|Implementado|Juan Beltran||27/08/2016|
-|R021 Send messages to administrators|En desarrollo|Juan Beltran||27/08/2016|
-|R022 Post a comment|En desarrollo|Carlos Felipe Agudelo||03/09/2016|
-|R023 Qualify Artwork|En desarrollo|Adriana Marcela Osorio F.||03/09/2016|
+|R001 Login|Implementado||Carlos Felipe Agudelo|Los mensajes de error mostrados al usuario son por defecto de StormPath, y se acumulan el número de veces que se cometa el error|21/08/2016|
+|R002 Create an account|Implementado| |Carlos Felipe Agudelo|El mensaje de error aparece antes de intentar la creación de la cuenta. La asignación de permisos en StormPath es incorrecta|21/08/2016|
+|R003 View artist profile|Implementado ||Carlos Felipe Agudelo| |21/08/2016|
+|R004 Edit artist profile|Implementado || Adriana Marcela Osorio | |23/08/016
+|R005 Create artwork|Implementado| | Adriana Marcela Osorio | No se realiza la validación del rol del usuario, que debe ser Artistas, para que pueda crear una obra de arte. Al menos no se encuentra definido en el CU |19/08/2016
+|R006 Edit artwork|Implementado || Adriana Marcela Osorio | |23/08/016
+|R007 Delete artwork|NO Implementado || Luis Florez | Al menos en la interfaz grafica no esta implementado | 20/08/2016
+|R008 View detail artwork|NO Implementado || Luis Florez | Al menos en la interfaz grafica no esta implementado |20/08/2016
+|R009 Create category|NO Implementado| | Luis Florez | Al menos en la interfaz grafica no esta implementado |20/08/2016
+|R010 Delete category|Implementado || Juan Beltran | No valida si la categoria es padre de otra al borrar, genera error 500 al intentar borrar una categoria que es padre de otra |27/08/2016|
+|R011 View detailcategory|Implementado || Juan Beltran | El rotulo de la categoria padre aparece sin espacio entre las dos palabras "ParentCategory" |27/08/2016|
+|R012 Edit category|Implementado || Juan Beltran | No es posible eliminar el padre de una categoria. Permite seleccionase a si misma como su padre |27/08/2016|
+|R013 Add items to wishList|Implementado |  || |
+|R014 Delete items to wishList|Implementado | | | |
+|R015 Get wishList|Implementado ||  | |
+|R016 Search artist|Implementado||Carlos Felipe Agudelo||25/08/2016|
+|R017 Add nationality to artist|Implementado||Adriana Marcela Osorio F.||24/08/2016|
+|R018 Add age to Client|Implementado||Luis Florez||26/08/2016|
+|R019 Add Credit Cards to Client|Implementado||Juan Beltran||27/08/2016|
+|R021 Send messages to administrators|En desarrollo||Juan Beltran||27/08/2016|
+|R022 Post a comment|En desarrollo||Carlos Felipe Agudelo||03/09/2016|
+|R023 Qualify Artwork|En desarrollo||Adriana Marcela Osorio F.||03/09/2016|
