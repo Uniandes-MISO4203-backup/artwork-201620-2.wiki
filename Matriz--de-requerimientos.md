@@ -21,4 +21,5 @@
 |R017 Add nationality to artist|Implementado|Adriana Marcela Osorio F.||24/08/2016|
 |R018 Add age to Client|Implementado|Luis Florez||26/08/2016|
 |R019 Add Credit Cards to Client|Implementado|Juan Beltran||27/08/2016|
-|R021 Send messages to administrators|En Desarrollo|Juan Beltran||27/08/2016|
+|R021 Send messages to administrators|En desarrollo|Juan Beltran||27/08/2016|
+|R022 Post a comment|En desarrollo|Carlos Felipe Agudelo||03/09/2016|
