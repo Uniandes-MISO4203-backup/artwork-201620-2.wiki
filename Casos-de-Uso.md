@@ -21,4 +21,4 @@
 * [R019 Add credit card to client](R019 Add credit card to client)
 * [R021 Send messages to administrators](R021 Send messages to administrators)
 * [R022 Post a comment](R022 Post a comment)
-* [R023 Qualify artwork](R022 Qualify artwork)
+* [R023 Qualify artwork](R023 Qualify artwork)
