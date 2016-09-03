@@ -1,5 +1,5 @@
 
-### Inicio
+## El proyecto
    * [Home](Home)
    * [Descripción global del proyecto](Descripción global del proyecto)
    * [Modelo conceptual inicial](Modelo conceptual inicial)
