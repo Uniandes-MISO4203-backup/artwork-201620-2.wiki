@@ -1,4 +1,4 @@
-## Ciclo 1
+## Ciclos
 ### Inicio
    * [Ciclo 1](Ciclo 1)
    * [Lanzamiento del proyecto](Home)
