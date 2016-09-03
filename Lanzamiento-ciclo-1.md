@@ -1,5 +1,3 @@
-# Lanzamiento ciclo 1
-
 # Objetivos del Grupo para el Ciclo 1
 1. El grupo debe tener claro el enunciado del proyecto y el funcionamiento de la aplicación actual.
 2. El grupo debe identificar el trabajo faltante, que se debe realizar para cumplir con las expectativas del cliente.
