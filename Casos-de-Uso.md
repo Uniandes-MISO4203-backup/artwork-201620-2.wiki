@@ -20,4 +20,4 @@
 * [R018 Create a Client with age](R018 Create a Client with age)
 * [R019 Add credit card to client](R019 Add credit card to client)
 * [R021 Send messages to administrators](R021 Send messages to administrators)
-* [R021 Post a comment](R021 Send messages to administrators)
+* [R022 Post a comment](R022 Post a comment)
