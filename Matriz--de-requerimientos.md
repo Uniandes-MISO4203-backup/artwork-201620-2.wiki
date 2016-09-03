@@ -1,7 +1,7 @@
 # Matriz de requerimientos 
 
 |Req |Estado | Dueño |Revisado por| Comentarios | Fecha|
-|---|----|-----|------|----|---|
+|---|----|---|---|----|---|
 |R001 Login|Implementado||Carlos Felipe Agudelo|Los mensajes de error mostrados al usuario son por defecto de StormPath, y se acumulan el número de veces que se cometa el error|21/08/2016|
 |R002 Create an account|Implementado| |Carlos Felipe Agudelo|El mensaje de error aparece antes de intentar la creación de la cuenta. La asignación de permisos en StormPath es incorrecta|21/08/2016|
 |R003 View artist profile|Implementado ||Carlos Felipe Agudelo| |21/08/2016|
