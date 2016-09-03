@@ -19,3 +19,4 @@
 * [R017 Add Nationality to Artist](R017 Add Nationality to Artist)
 * [R018 Create a Client with age](R018 Create a Client with age)
 * [R019 Add credit card to client](R019 Add credit card to client)
+* [R021 Send messages to administrators](R021 Send messages to administrators)
