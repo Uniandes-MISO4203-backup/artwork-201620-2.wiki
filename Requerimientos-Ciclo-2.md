@@ -15,7 +15,7 @@ Desarrollar los siguientes requerimientos:
 **Responsable:** Luis Florez <br>
 **Descripción:** 
 * El cliente puede agregar un comentario a un Artista.
-* El cliente puede ver los comentarios que se le han hecho a un artista
+* El cliente puede ver los comentarios que se le han hecho a un artista  
 **Criterio de selección del requerimiento:**  
 Se escogio este requerimiento porque es uno de los requerimientos sugeridos en la lista de Req. propuesta y es realtivamante independiente de los demás requerimientos propuestos.
 <br>
