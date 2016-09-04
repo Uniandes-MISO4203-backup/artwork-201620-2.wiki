@@ -22,3 +22,4 @@
 * [R021 Send messages to administrators](R021 Send messages to administrators)
 * [R022 Post a comment](R022 Post a comment)
 * [R023 Qualify artwork](R023 Qualify Artwork)
+* [R024 Comment on Artist](R024 Commnet on Artist)
