@@ -11,3 +11,11 @@ Desarrollar los siguientes requerimientos:
 <br>
 
 
+## R024: Comment on Artist:
+**Responsable:** Luis Florez <br>
+**Descripción:** 
+* El cliente puede agregar un comentario a un Artista.
+* El cliente puede ver los comentarios que se le han hecho a un artista
+<br>
+
+
