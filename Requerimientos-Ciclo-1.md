@@ -10,6 +10,6 @@ Responsable: Adriana Marcela Osorio Fernandez
 ## Adicionar una nueva entidad con relación composición:
 Descripción : agregar una entidad llamada "CreditCard" la cual debe estar relacionada con la entidad "Client" que contendrá la información de la tarjeta de crédito del usuario
 Responsable : Juan Camilo
-## Adicionar atributo "score" a objeto artista"
+## Adicionar atributo "score" a objeto "artist"
 Descripción: agregar atributo "score" a objeto artista, para que los clientes puedan calificar el trabajo de los artistas, de esta forma los artistas tendrán una calificación general de su trabajo.
 Responsable: David Andrés Rojas Arias
