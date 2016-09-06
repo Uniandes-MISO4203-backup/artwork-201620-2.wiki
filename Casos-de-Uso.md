@@ -19,7 +19,7 @@
 * [R017 Add Nationality to Artist](R017 Add Nationality to Artist)
 * [R018 Create a Client with age](R018 Create a Client with age)
 * [R019 Add credit card to client](R019 Add credit card to client)
-* [R20 Add field "score" to Object Artist]()
+* [R20 Add field "score" to Object Artist](R20)
 * [R021 Send messages to administrators](R021 Send messages to administrators)
 * [R022 Post a comment](R022 Post a comment)
 * [R023 Qualify artwork](R023 Qualify Artwork)
