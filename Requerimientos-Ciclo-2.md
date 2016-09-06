@@ -21,4 +21,8 @@ Desarrollar los siguientes requerimientos:
 Se escogio este requerimiento porque es uno de los requerimientos sugeridos en la lista de Req. propuesta y es realtivamante independiente de los demás requerimientos propuestos.
 <br>
 
-
+## R025: Module Shops:
+**Responsable:** David Rojas <br>
+**Descripción:** 
+* El cliente puede realizar compras.
+* El cliente puede ver la lista de compras que ha realizado y sus detalles.
