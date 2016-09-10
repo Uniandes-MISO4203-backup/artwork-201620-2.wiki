@@ -23,5 +23,5 @@
 * [R021 Send messages to administrators](R021 Send messages to administrators)
 * [R022 Post a comment](R022 Post a comment)
 * [R023 Qualify artwork](R023 Qualify Artwork)
-* [R024 Comment on Artist](R024 Comment on Artist)
+* [R024 Add like to Artist](R024 Add like to Artist)
 * [R025 Create a module where clients can see their shops](R025 Module Shops)
