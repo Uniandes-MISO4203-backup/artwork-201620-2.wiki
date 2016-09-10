@@ -11,14 +11,14 @@ Desarrollar los siguientes requerimientos:
 <br>
 
 
-## R024: Comment on Artist:
+## R024: Add like to Artist:
 **Responsable:** Luis Florez <br>
 **Descripción:** 
-* El cliente puede agregar un comentario a un Artista.
-* El cliente puede ver los comentarios que se le han hecho a un artista  
+* El cliente puede agregar un like a un Artista.
+* El cliente puede ver el numero de likes que tiene un artista   
 
 **Criterio de selección del requerimiento:**  
-Se escogio este requerimiento porque es uno de los requerimientos sugeridos en la lista de Req. propuesta y es realtivamante independiente de los demás requerimientos propuestos.
+Se escogio este requerimiento porque es similar a uno de los requerimientos sugeridos en la lista de Req. propuesta y es realtivamante independiente de los demás requerimientos propuestos.
 <br>
 
 ## R025: Module Shops:
