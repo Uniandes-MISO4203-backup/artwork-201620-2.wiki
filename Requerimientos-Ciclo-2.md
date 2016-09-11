@@ -26,3 +26,9 @@ Se escogio este requerimiento porque es similar a uno de los requerimientos suge
 **Descripción:** 
 * El cliente puede realizar compras.
 * El cliente puede ver la lista de compras que ha realizado y sus detalles.
+
+## R021:Send message to administrators
+**Responsable:** Juan Beltran <br>
+**Descripción:** 
+* Un cliente puede enviar mensajes al administrador dentro de la aplicación
+* El administrador puede leer los mensajes recibidos por los clientes
