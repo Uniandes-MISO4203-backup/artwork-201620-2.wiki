@@ -11,7 +11,7 @@ Desarrollar los siguientes requerimientos:
 <br>
 
 
-## R024: Add like to Artwork:
+## R024: Add like to Artist:
 **Responsable:** Luis Florez <br>
 **Descripción:** 
 * El cliente puede agregar un like a un Artwork.
