@@ -24,4 +24,4 @@
 |R021 Send messages to administrators|Implementado|Juan Beltran|||27/08/2016|
 |R022 Post a comment|En desarrollo|Carlos Felipe Agudelo|||03/09/2016|
 |R023 Qualify Artwork|En desarrollo|Adriana Marcela Osorio F.|||03/09/2016|
-|R024 Add like to Artist|En desarrollo|Luis Florez|||04/09/2016|
+|R024 Add like to Artwork|En desarrollo|Luis Florez|||04/09/2016|
