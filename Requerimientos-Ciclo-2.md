@@ -8,7 +8,7 @@ Desarrollar los siguientes requerimientos:
 * El cliente puede ver la calificación general de una obra de arte dentro de la aplicación
 * La calificación general de la obra se obtiene del siguiente calculo: Promedio de las calificaciones recibidas por parte de los clientes
 * Si la obra de arte no tiene calificaciones, no se mostrará ninguna calificación general
-* Presione aquí para mayor información.] (R023 Qualify Artwork)
+* [Presione aquí para mayor información.] (R023 Qualify Artwork)
 <br>
 
 
