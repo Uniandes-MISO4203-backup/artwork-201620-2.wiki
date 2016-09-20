@@ -6,13 +6,13 @@ Desarrollar los siguientes requerimientos:
 **Descripción:** 
 * Un cliente puede enviar mensajes al administrador dentro de la aplicación
 * El administrador puede leer los mensajes recibidos por los clientes
-* [Presione aquí para mayor información.] (R023 Qualify Artwork)
 
-## R022: Add comment to Artwork
+## R022: Post a comment
 **Responsable:** Carlos Felipe Agudelo <br>
 **Descripción:** 
 * Un cliente puede añadir un comentario a una obra de arte de la aplicación
 * Otros clientes están en capacidad de ver los comentarios de una obra de arte
+* [Presione aquí para mayor información.] (R022 Post a comment)
 
 ## R023: Qualify Artwork:
 **Responsable:** Adriana Marcela Osorio Fernandez <br>
