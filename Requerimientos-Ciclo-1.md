@@ -5,6 +5,8 @@ Descripción: Se permite a un usuario buscar un artista por su nombre.
 Responsable: Carlos Felipe Agudelo Ospina
 [Presione aquí para mayor información.] (R016 Search artist)
 ## Agregar el atributo age al cliente
+Descripción: Se agrega el atributo edad "age" al cliente.    
+Responsable: Luis Esteban Florez
 ## Adicionar nacionalidad al artista (Nueva entidad de relación simple):
 Descripción: Crear la nueva entidad "Nacionalidad" de relación simple con la entidad Artista, haciendo cambios en el proyecto front para adicionar el nuevo modulo "Nationality" y crear los servicios rest. Ademas de cambios en el proyecto backend para incluir la logica de persitencia a la DB.<br>
 Responsable: Adriana Marcela Osorio Fernandez <br>
