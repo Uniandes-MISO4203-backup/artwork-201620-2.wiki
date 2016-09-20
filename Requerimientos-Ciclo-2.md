@@ -1,6 +1,18 @@
 #Requerimientos Ciclo 2
 Desarrollar los siguientes requerimientos:
 
+## R021:Send message to administrators
+**Responsable:** Juan Beltran <br>
+**Descripción:** 
+* Un cliente puede enviar mensajes al administrador dentro de la aplicación
+* El administrador puede leer los mensajes recibidos por los clientes
+
+## R022: Add comment to Artwork
+**Responsable:** Carlos Felipe Agudelo <br>
+**Descripción:** 
+* Un cliente puede añadir un comentario a una obra de arte de la aplicación
+* Otros clientes están en capacidad de ver los comentarios de una obra de arte
+
 ## R023: Qualify Artwork:
 **Responsable:** Adriana Marcela Osorio Fernandez <br>
 **Descripción:** 
@@ -23,15 +35,3 @@ Se escogió este requerimiento ya que permite que los esfuerzos se enfoquen mas 
 **Criterio de selección del requerimiento:**  
 Se escogio este requerimiento porque es similar a uno de los requerimientos sugeridos en la lista de Req. propuesta.
 <br>
-
-## R025: Module Shops:
-**Responsable:** David Rojas <br>
-**Descripción:** 
-* El cliente puede realizar compras.
-* El cliente puede ver la lista de compras que ha realizado y sus detalles.
-
-## R021:Send message to administrators
-**Responsable:** Juan Beltran <br>
-**Descripción:** 
-* Un cliente puede enviar mensajes al administrador dentro de la aplicación
-* El administrador puede leer los mensajes recibidos por los clientes
