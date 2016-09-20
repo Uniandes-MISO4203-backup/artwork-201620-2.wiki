@@ -27,7 +27,7 @@ Se escogió este requerimiento ya que requiere trabajo en las todas las capas de
 * Si la obra de arte no tiene calificaciones, no se mostrará ninguna calificación general
 * [Presione aquí para mayor información.] (R023 Qualify Artwork)
 * Criterio de selección del requerimiento: 
-Se escogió este requerimiento ya que ademas de tener que realizar trabajo en todas las capas de la aplicación, se escogió ya que permite que los esfuerzos se enfoquen mas en el FrontEnd "Angular" tecnología que aun es desconocida para el responsable. 
+Se escogió este requerimiento ya que ademas de tener que realizar trabajo en todas las capas de la aplicación, requiere que los esfuerzos se enfoquen mas en el FrontEnd "Angular" tecnología que aun es desconocida para el responsable. 
 <br>
 
 
