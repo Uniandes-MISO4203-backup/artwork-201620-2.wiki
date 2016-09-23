@@ -37,6 +37,6 @@ Se escogió este requerimiento ya que ademas de tener que realizar trabajo en to
 * El cliente puede agregar un like a un Artist.
 * El cliente puede ver el numero de likes que tiene un Artist de un Artwork.   
 * [Presione aquí para mayor información.] (R024 Add like to Artist)
-**Criterio de selección del requerimiento:**  
+*Criterio de selección del requerimiento:**  
 Se escogio este requerimiento porque es similar a uno de los requerimientos sugeridos en la lista de Req. propuesta.
 <br>
