@@ -40,7 +40,8 @@ Asignar un responsable para revisar sonar
 **Menos de:** No revisar que los requerimientos funcionen correctamente con todos los roles, por falta de permisos en stormpath<br>
 **Dejar de hacer:** Registrar en Teamwork  los tiempos que se invirtieron en las tareas que no son acordes a la realidad<br>
 **Seguir Haciendo:** La implementación de los requerimientos en una etapa temprana del ciclo, para garantizar la entrega a tiempo y sin afanes de ultima hora.<br>
-**Empezar a hacer:** Mantener la wiki de github actualizada, con la información completa de cada uno de los requerimientos
+**Empezar a hacer:** Mantener la wiki de github actualizada, con la información completa de cada uno de los requerimientos<br>
+Revisar la cobertura de las pruebas unitarias, para superar el 80%
 
 ### 5.4 Reflexión estrella de Juan Camilo Beltran
 **Mas de:** <br>
