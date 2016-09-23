@@ -21,4 +21,6 @@ Juan Camilo:
 ![](http://i.imgur.com/sHpzflF.png)
 ## 5. Reflexión estrella de mar individual y grupal
 
+
+
 ## 6. Plan de mejora
