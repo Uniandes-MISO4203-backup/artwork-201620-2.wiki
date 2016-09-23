@@ -19,8 +19,6 @@ Carlos:
 ![](http://i.imgur.com/1KJMe4v.png)
 Juan Camilo:
 ![](http://i.imgur.com/sHpzflF.png)
-## 5. Reflexión estrella de mar individual y grupal
-
-
-
+## 5. Reflexión estrella de mar
+![](http://i.imgur.com/PAgRhQm.png)
 ## 6. Plan de mejora
