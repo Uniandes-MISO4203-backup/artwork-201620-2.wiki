@@ -14,7 +14,7 @@
 
 ![](https://github.com/le99/gestionImages/blob/master/c2/teamwork/team%20Luis%20c2.png)
 Adriana:
-![](http://imgur.com/a/XyZ90.png)
+![](http://imgur.com/HjOPXcC)
 Carlos:
 ![](https://github.com/le99/gestionImages/blob/master/c2/teamwork/team%20carlos%20c2.png)
 Juan Camilo:
