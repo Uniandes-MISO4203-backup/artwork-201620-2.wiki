@@ -22,3 +22,7 @@ Juan Camilo:
 ## 5. Reflexión estrella de mar
 ![](http://i.imgur.com/PAgRhQm.png)
 ## 6. Plan de mejora
+### 1. Realizar una reunión al inicio del siguiente ciclo en la que cada integrante exponga claramente el requerimiento que desea desarrollar y se determine cuales son elegidos.
+### 2. Poner cada tarea asignada en la semana en TeamWork y realizar un seguimiento semanal en esta herramienta.
+### 3. Revisar después de cada commit a la rama maestra los cambios en el SonarQube del proyecto y corregir lo que se pueda inmediatamente.
+### 4. Revisar por cada requerimiento antes de hacer commit a la rama maestra que la aplicación funciona correctamente para cada uno de los roles.
