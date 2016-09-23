@@ -10,7 +10,7 @@
 ![](https://github.com/le99/gestionImages/blob/master/issues-c2.png)
 ![](https://github.com/le99/gestionImages/blob/master/Documentation-c2.png)
    
-4. Métricas de proceso
+## 4. Métricas de proceso
 Luis:
 ![](https://github.com/le99/gestionImages/blob/master/c2/teamwork/team%20Luis%20c2.png)
 Adriana:
