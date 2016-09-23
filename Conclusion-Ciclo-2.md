@@ -1,6 +1,6 @@
-1. Encuestas evaluación de pares
-2. Análisis resultados de la encuestas (individual)
-3. Métricas de producto
+## 1. Encuestas evaluación de pares
+## 2. Análisis resultados de la encuestas (individual)
+## 3. Métricas de producto
 ![](http://i.imgur.com/NOGW6fS.png)
 ![](http://i.imgur.com/BA1L7uY.png)
 ![](http://i.imgur.com/PQeiBRl.png)
@@ -19,6 +19,6 @@ Carlos:
 ![](http://i.imgur.com/1KJMe4v.png)
 Juan Camilo:
 ![](http://i.imgur.com/sHpzflF.png)
-5. Reflexión estrella de mar individual y grupal
+## 5. Reflexión estrella de mar individual y grupal
 
-6. Plan de mejora
+## 6. Plan de mejora
