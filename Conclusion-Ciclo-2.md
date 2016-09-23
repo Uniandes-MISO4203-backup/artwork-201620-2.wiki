@@ -26,3 +26,4 @@ Juan Camilo:
 ### 2. Poner cada tarea asignada en la semana en TeamWork y realizar un seguimiento semanal en esta herramienta.
 ### 3. Revisar después de cada commit a la rama maestra los cambios en el SonarQube del proyecto y corregir lo que se pueda inmediatamente.
 ### 4. Revisar por cada requerimiento antes de hacer commit a la rama maestra que la aplicación funciona correctamente para cada uno de los roles.
+### 5. Asignar un responsable para revisar semanalmente las fechas y alcance de entregables.
