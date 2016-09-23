@@ -1,8 +1,8 @@
 Cada integrante selecciona un requerimiento, para implementar en el ciclo 2.
-## R21 - Send message to administrators
-## R22 - Post a comment
-## R23 - Qualify Artwork
-## R24 - Add like to Artist
+### R21 - Send message to administrators
+### R22 - Post a comment
+### R23 - Qualify Artwork
+### R24 - Add like to Artist
 
 
 # Criterio de selección de requerimientos
