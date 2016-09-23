@@ -7,8 +7,8 @@
 ![](https://github.com/le99/gestionImages/blob/master/coverage-c2.png)
 ![](https://github.com/le99/gestionImages/blob/master/issues-c2.png)
 ![](https://github.com/le99/gestionImages/blob/master/Documentation-c2.png)
-
-1. Métricas de proceso
+   
+4. Métricas de proceso
 
 5. Reflexión estrella de mar individual y grupal
 
