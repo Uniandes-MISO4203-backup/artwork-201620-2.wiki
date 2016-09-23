@@ -1,7 +1,7 @@
 1. Encuestas evaluación de pares
 2. Análisis resultados de la encuestas (individual)
 3. Métricas de producto
-
+![](http://i.imgur.com/NOGW6fS.png)
 ![](http://i.imgur.com/BA1L7uY.png)
 ![](http://i.imgur.com/PQeiBRl.png)
 ![](https://github.com/le99/gestionImages/blob/master/Reliability-c2.png)
