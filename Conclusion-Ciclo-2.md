@@ -2,6 +2,7 @@
 2. Análisis resultados de la encuestas (individual)
 3. Métricas de producto
 
+![](http://i.imgur.com/PQeiBRl.png)
 ![](https://github.com/le99/gestionImages/blob/master/Reliability-c2.png)
 ![](https://github.com/le99/gestionImages/blob/master/complexity-c2.png)
 ![](https://github.com/le99/gestionImages/blob/master/coverage-c2.png)
