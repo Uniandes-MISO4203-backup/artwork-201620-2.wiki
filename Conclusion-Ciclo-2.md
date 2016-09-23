@@ -11,12 +11,12 @@
 ![](https://github.com/le99/gestionImages/blob/master/Documentation-c2.png)
    
 4. Métricas de proceso
-
+Luis:
 ![](https://github.com/le99/gestionImages/blob/master/c2/teamwork/team%20Luis%20c2.png)
 Adriana:
 ![](http://imgur.com/HjOPXcC)
 Carlos:
-![](https://github.com/le99/gestionImages/blob/master/c2/teamwork/team%20carlos%20c2.png)
+![](http://i.imgur.com/1KJMe4v.png)
 Juan Camilo:
 ![](https://github.com/le99/gestionImages/blob/master/c2/teamwork/team%20juan%20camilo%20c2.png)
 5. Reflexión estrella de mar individual y grupal
