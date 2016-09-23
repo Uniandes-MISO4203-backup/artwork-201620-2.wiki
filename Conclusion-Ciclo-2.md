@@ -20,6 +20,36 @@ Carlos:
 Juan Camilo:
 ![](http://i.imgur.com/sHpzflF.png)
 ## 5. Reflexión estrella de mar
+### 5.1 Reflexión estrella de Carlos Felipe Agudelo
+**Mas de:** Reuniones cortas al final de la clase para aclarar responsabilidades y tareas<br>
+**Menos de:** Poco uso de TeamWork para seguimiento del grupo<br>
+**Dejar de hacer:** Asignación de requerimientos individual<br>
+**Seguir Haciendo:**Asignación  de tareas en WhatsApp y TeamWork.<br>
+**Empezar a hacer:** Seguimiento continuo de la calidad del código en Sonar
+
+### 5.2 Reflexión estrella de Luis Florez
+**Mas de:** Mayor frecuencia de integracion  del codigo.<br>
+**Menos de:** (Tiempos muy largos de retroalimentacion) Menos Tavis-ci? Sonar?<br>
+**Dejar de hacer:** Desarrollo sin altos estandares de codificacion<br>
+**Empezar a hacer:** Asignar a un responsable para revisar las fechas y alcances de los entregables para no tener sorpresas.<br>
+Asignar un responsable para revisar sonar
+
+
+### 5.3 Reflexión estrella de Adriana Marcela Osorio
+**Mas de:** Mas comunicación entre los participantes del equipo a la hora de seleccionar los requerimientos<br>
+**Menos de:** No revisar que los requerimientos funcionen correctamente con todos los roles, por falta de permisos en stormpath<br>
+**Dejar de hacer:** Registrar en Teamwork  los tiempos que se invirtieron en las tareas que no son acordes a la realidad<br>
+**Seguir Haciendo:** La implementación de los requerimientos en una etapa temprana del ciclo, para garantizar la entrega a tiempo y sin afanes de ultima hora.<br>
+**Empezar a hacer:** Mantener la wiki de github actualizada, con la información completa de cada uno de los requerimientos
+
+### 5.4 Reflexión estrella de Juan Camilo Beltran
+**Mas de:** <br>
+**Menos de:** <br>
+**Dejar de hacer:** <br>
+**Seguir Haciendo:** <br>
+**Empezar a hacer:** 
+
+### 5.5 Reflexión estrella de Mar Grupal
 ![](http://i.imgur.com/PAgRhQm.png)
 ## 6. Plan de mejora
 ### 1. Realizar una reunión al inicio del siguiente ciclo en la que cada integrante exponga claramente el requerimiento que desea desarrollar y se determine cuales son elegidos.
