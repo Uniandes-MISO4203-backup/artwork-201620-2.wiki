@@ -11,6 +11,3 @@ Este requerimiento fue seleccionado porque permite a los usuarios que ingresan a
 ## R24 - Add like to Artist
 Se escogio este requerimiento porque es similar a uno de los requerimientos sugeridos en la lista de Req. propuesta. 
 
-<br><br>
-**Para Mayor información diríjase a: [Ciclo 2 -> Requerimientos Ciclo 2](Requerimientos Ciclo 2)**
-
