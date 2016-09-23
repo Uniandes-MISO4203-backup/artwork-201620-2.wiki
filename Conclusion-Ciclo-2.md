@@ -21,8 +21,6 @@ Juan Camilo:
 ![](http://i.imgur.com/sHpzflF.png)
 ## 5. Reflexión estrella de mar individual y grupal
 
-|Req |Estado | Dueño |Revisado por| Comentarios | Fecha|
-|---|----|---|---|----|---|
-|R001 Login|Implementado||Carlos Felipe Agudelo|Los mensajes de error mostrados al usuario son por defecto de StormPath, y se acumulan el número de veces que se cometa el error|21/08/2016|
+
 
 ## 6. Plan de mejora
