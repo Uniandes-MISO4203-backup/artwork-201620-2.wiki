@@ -6,8 +6,8 @@
 |------|-----------|-------|
 |Adriana Marcela Osorio Fernández|am.osorio|Desarrollador|
 |Carlos Felipe Agudelo Ospina|cf.agudelo12|Líder|
-|Juan Camilo Beltrán Botero|jc.beltranb|Desarrollador|
-|Luis Estebán Florez Salamanca|le.florez602|Líder de planeación|
+|Juan Camilo Beltrán Botero|jc.beltranb|Líder de calidad - Desarrollador|
+|Luis Estebán Florez Salamanca|le.florez602|Líder de planeación - Desarrollador|
 
 #Definición de Roles
 ### Líder de planeación: 
