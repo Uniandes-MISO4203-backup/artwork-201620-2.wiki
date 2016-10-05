@@ -6,9 +6,8 @@
 |------|-----------|-------|
 |Adriana Marcela Osorio Fernández|am.osorio|Desarrollador|
 |Carlos Felipe Agudelo Ospina|cf.agudelo12|Líder|
-|David Andrés Rojas Arias|da.rojas53|Desarrollador|
 |Juan Camilo Beltrán Botero|jc.beltranb|Desarrollador|
-|Luis Estebán Florez Salamanca|le.florez602|Desarrollador|
+|Luis Estebán Florez Salamanca|le.florez602|Líder de planeación|
 
 
 
