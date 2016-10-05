@@ -17,7 +17,7 @@
 
 ### Lider de calidad:
 1. Revisar Sonar: Revisar que la deuda técnica no aumente y por el contratio disminuya. Validar que no se generen issues, en dado caso realizar la corrección especifica, si es una falla grave debe informar al desarrollador para que realice las correcciones.
-2. Revisar la cobertura de las pruebas: Revisar en sonar que la cobertura de las pruebas aumente, con una meta de 80%.
+2. Revisar la cobertura de las pruebas: Revisar en sonar que la cobertura de las pruebas aumente, con una meta de 80%, en dado caso informar al desarrollador para que complemente las pruebas.
 2. Revisar travis: Validar que travis permanezca en verde e informar a la persona que subió el codigo cuando se evidencien problemas en travis por los commits realizados.
 
 
