@@ -4,10 +4,10 @@
 
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
-|Adriana Marcela Osorio Fernández|am.osorio|Desarrollador|
-|Carlos Felipe Agudelo Ospina|cf.agudelo12|Líder - Desarrollador|
-|Juan Camilo Beltrán Botero|jc.beltranb|Líder de calidad - Desarrollador|
-|Luis Estebán Florez Salamanca|le.florez602|Líder de planeación - Desarrollador|
+|Adriana Marcela Osorio Fernández|am.osorio|Líder de Desarrollo - Desarrollador|
+|Carlos Felipe Agudelo Ospina|cf.agudelo12|Líder de Grupo - Desarrollador|
+|Juan Camilo Beltrán Botero|jc.beltranb|Líder de Calidad - Desarrollador|
+|Luis Estebán Florez Salamanca|le.florez602|Líder de Planeación - Desarrollador|
 
 #Definición de Roles
 ### Líder de planeación: 
