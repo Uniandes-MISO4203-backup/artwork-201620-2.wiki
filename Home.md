@@ -5,7 +5,7 @@
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
 |Adriana Marcela Osorio Fernández|am.osorio|Desarrollador|
-|Carlos Felipe Agudelo Ospina|cf.agudelo12|Líder|
+|Carlos Felipe Agudelo Ospina|cf.agudelo12|Líder - Desarrollador|
 |Juan Camilo Beltrán Botero|jc.beltranb|Líder de calidad - Desarrollador|
 |Luis Estebán Florez Salamanca|le.florez602|Líder de planeación - Desarrollador|
 
