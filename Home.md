@@ -9,6 +9,16 @@
 |Juan Camilo Beltrán Botero|jc.beltranb|Desarrollador|
 |Luis Estebán Florez Salamanca|le.florez602|Líder de planeación|
 
+#Definición de Roles
+Líder de planeación: 
+1. Subir las tareas del equipo a team work, asignadas a cada integrante y con la granularidad requerida.
+2. Hacer seguimiento del avance de las tareas del equipo
+3. Sacar métricas de estimación 
+
+Lider de calidad:
+1. Revisar Sonar: Revisar que la deuda tecnica no aumente y por el contratio disminuya. Ademas que no se generen issues.
+2. Revisar travis: Validar que travis permanezca en verde e informar a la persona que subió el codigo cuando se evidencien problemas en travis por los commits realizados.
+
 
 
 # Reglas de Funcionamiento del Grupo
