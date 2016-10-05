@@ -20,6 +20,16 @@
 2. Revisar la cobertura de las pruebas: Revisar en sonar que la cobertura de las pruebas aumente, con una meta de 80%, en dado caso informar al desarrollador para que complemente las pruebas.
 2. Revisar travis: Validar que travis permanezca en verde e informar a la persona que subió el codigo cuando se evidencien problemas en travis por los commits realizados.
 
+### Lider de desarrollo:
+1. Tener claros los requerimientos del equipo: Validar con cada integrante el alcance de su requerimiento y revisar en la wiki que se haya documentado y generando la documentación completa: Caso de uso, matriz de requerimiento y pagina del ciclo actual.
+2. Revisar la entrega de cada ciclo: Al final del desarrollo descargar el código y validar que los requerimientos funcionen correctamente, incluidos los permisos de stormpath.
+
+### Líder del grupo:
+1. Coordinar reuniones
+2. Servir como mediador entre la profesora y el grupo
+3. Estar pendiente de los entregables del ciclo
+
+
 
 
 # Reglas de Funcionamiento del Grupo
