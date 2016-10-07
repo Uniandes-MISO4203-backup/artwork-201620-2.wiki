@@ -1,6 +1,6 @@
 ## Objetivos y Metricas
 ### Objetivo 1:
-Al final del ciclo 3, se espera reducir la deuda técnica del código en un 20%.
+Al final del ciclo 3, se espera reducir la deuda técnica del código en un 20%
 ### Métrica 1:
 Disminución de deuda técnica=(1-Deuda técnica actual/Deuda técnica al final del sprint)*100
 ### Objetivo 2:
