@@ -44,9 +44,6 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 
 * El líder de calidad estará en capacidad de solicitar al integrante del equipo la mejora en la calidad del código implementado, con el fin de corregir las issses generadas o aumentar la cobertura de pruebas del código.
 
-<br>
-
-
 ## Estimación
 Responsable Luis
 
