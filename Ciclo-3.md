@@ -14,23 +14,27 @@ Al final del ciclo 3, se espera que el grupo haya mejorado su estimación de tar
 
 ## Identificación de Riesgos y Estrategias de Mitigación
 
-**1. Si los integrantes del equipo no tienen una definición clara del alcance de los requerimientos asignados, entonces se crearan funcionalidades incompletas, que no cumplen con las expectativas del cliente.** <br>
+### Riesgo 1:
+Si los integrantes del equipo no tienen una definición clara del alcance de los requerimientos asignados, entonces se crearan funcionalidades incompletas, que no cumplen con las expectativas del cliente.** <br>
 **Mitigación:**
 * Se deberá realizar una reunión con los integrantes del equipo en donde se discutan los requerimientos a realizar en el ciclo.
 * Cada integrante del equipo deberá documentar los requerimientos asignados en la wiki, en donde se incluya el caso de uso detallado, que permita identificar el alcance del requerimiento.
 * El líder de desarrollo del equipo revisará la documentación generada por cada integrante y validará si los alcances definidos en los Casos de Uso cumplen con la necesidad del cliente, en caso contrario solicitará las respectivas correcciones al compañero.
 <br>
 
-**2.Si en el desarrollo de un requerimiento se encuentran dependencias con otros requerimientos asignados a otros miembros del equipo, se generaran retrasos en el desarrollo del requerimiento y los entregables del ciclo.** <br>
+### Riesgo 2:
+Si en el desarrollo de un requerimiento se encuentran dependencias con otros requerimientos asignados a otros miembros del equipo, se generaran retrasos en el desarrollo del requerimiento y los entregables del ciclo.** <br>
 **Mitigación:**
 * Establecer una política de empezar a trabajar requerimientos en entregas parciales por capas de la arquitectura.
 <br>
 
-**3.Si el equipo no realiza una estimación de tiempo/esfuerzo adecuada de los requerimientos entonces se podrían generar sobre esfuerzos por parte de los integrantes del equipo e incumplimiento en los entregables del ciclo.** <br>
+### Riesgo 3:
+Si el equipo no realiza una estimación de tiempo/esfuerzo adecuada de los requerimientos entonces se podrían generar sobre esfuerzos por parte de los integrantes del equipo e incumplimiento en los entregables del ciclo.** <br>
 **Mitigación:**
 * Como el equipo ya tiene un conocimiento previo de las capacidades de cada uno de sus integrantes, se realizará una reunión en la que se definirá la estimación de tiempo de cada uno de los requerimientos a juicio de expertos, en la que participen todos los integrantes del equipo y los tiempos se determinen de acuerdo a un consenso. El líder de planeación generará las tareas de cada uno de los requerimientos según los tiempos definidos y realizará seguimiento a sus compañeros para validar que lo estimado esté acorde con el esfuerzo invertido.**<br>
 
-**4.Si los integrantes del equipo no realizan la construcción de los requerimientos con código de alta calidad entonces se aumentará la deuda técnica del proyecto y se tendría que invertir tiempo en el siguiente ciclo para su corrección.** <br>
+### Riesgo 4:
+Si los integrantes del equipo no realizan la construcción de los requerimientos con código de alta calidad entonces se aumentará la deuda técnica del proyecto y se tendría que invertir tiempo en el siguiente ciclo para su corrección.** <br>
 **Mitigación:**<br>
 * Cada uno de los integrantes como parte de sus compromisos debe verificar en Sonar, que el codigo realizado no genere issues y por lo tanto aumento en la deuda técnica.
 
