@@ -17,7 +17,7 @@ Descripción breve<br>
 
 
 ## R027: Comentar y calificar obra de arte
-**Responsable:** Luis <br>
+**Responsable:** Luis Florez<br>
 **Descripción:** 
 * Como usuario registrado puedo agregar un comentario con calificacion a una obra, siempre y cuando no haya comentado la obra anteriormente. 
 * No necesito estar registrado para ver los comentarios y calificaciones de otros usuarios.
@@ -34,7 +34,7 @@ Descripción breve<br>
 
 
 ## R029: Ver obras por categoria o artista
-**Responsable:** Luis <br>
+**Responsable:** Luis Florez<br>
 **Descripción:** 
 * Cualquier usuario puede ver las obras y filtrar las ya sea por categoria (atravez de un arbol de categorias) o por nombre del artista.
 
