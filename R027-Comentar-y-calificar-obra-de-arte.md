@@ -14,7 +14,7 @@ Este requerimiento une a los requerimientos R022 y R023
 |                        | 3. En el detalle de la obra de arte se visualiza la calificación general de obra y los comentarios|
 |                        | 4. El usuario otorga una calificación de 1 a 5 a la obra de arte |
 |                        | 5. El usuario agrega un comentario |
-|                        | 5. El usuario hace click para publicar al mismo tiempo la calificacion y el comentario |
-|                        | 6. En el detalle de la obra se actualiza la calificación general de la obra, teniendo en cuenta la calificación otorgada por el cliente. Tambien aparece el nuevo comentario.|
+|                        | 6. El usuario hace click para publicar al mismo tiempo la calificacion y el comentario |
+|                        | 7. En el detalle de la obra se actualiza la calificación general de la obra, teniendo en cuenta la calificación otorgada por el cliente. Tambien aparece el nuevo comentario.|
 |Postcondición:| La calificación general de la obra se obtiene del siguiente calculo: Promedio de las calificaciones recibidas por parte de los clientes |
 |Caminos de excepción: | Si el cliente ya ha comentado la obra aparece un error en la pantalla |
