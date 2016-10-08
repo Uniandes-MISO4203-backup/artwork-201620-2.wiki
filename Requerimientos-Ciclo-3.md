@@ -38,7 +38,7 @@ Descripción breve<br>
 **Descripción:** 
 * Cualquier usuario puede ver las obras y filtrar las ya sea por categoria (atravez de un arbol de categorias) o por nombre del artista.
 
-**[Ver Caso de Uso](Caso de uso ##)**
+**[Ver Caso de Uso](R029 Ver obras por categoria o artista)**
 
 ## R030: Lista de deseos
 **Responsable:** Carlos <br>
