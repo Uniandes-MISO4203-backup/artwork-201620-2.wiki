@@ -22,7 +22,7 @@ Descripción breve<br>
 * Como usuario registrado puedo agregar un comentario con calificacion a una obra, siempre y cuando no haya comentado la obra anteriormente. 
 * No necesito estar registrado para ver los comentarios y calificaciones de otros usuarios.
 
-**[Ver Caso de Uso](Caso de uso ##)**
+**[Ver Caso de Uso](R027 Comentar y calificar obra de arte)**
 
 
 
