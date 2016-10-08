@@ -24,6 +24,22 @@ Descripción breve<br>
 
 **[Ver Caso de Uso](Caso de uso ##)**
 
+
+
+## R028: Mejorar interfaz de usuario
+**Responsable:** Carlos <br>
+**Descripción:** 
+
+**[Ver Caso de Uso](Caso de uso ##)**
+
+
+## R029: Ver obras por categoria o artista
+**Responsable:** Luis <br>
+**Descripción:** 
+* Cualquier usuario puede ver las obras y filtrar las ya sea por categoria (atravez de un arbol de categorias) o por nombre del artista.
+
+**[Ver Caso de Uso](Caso de uso ##)**
+
 ## R0XX: Nombre del requerimiento
 **Responsable:** Nombre del responsable <br>
 **Descripción:** 
