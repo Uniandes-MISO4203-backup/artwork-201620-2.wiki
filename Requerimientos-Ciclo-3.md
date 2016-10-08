@@ -20,7 +20,8 @@ Descripción breve<br>
 **Responsable:** Luis <br>
 **Descripción:** 
 * Como usuario registrado puedo agregar un comentario con calificacion a una obra, siempre y cuando no haya comentado la obra anteriormente. 
-* No necesito estar registrado para ver los comentarios y calificaciones de otros usuarios.   <br>
+* No necesito estar registrado para ver los comentarios y calificaciones de otros usuarios.
+
 **[Ver Caso de Uso](Caso de uso ##)**
 
 ## R0XX: Nombre del requerimiento
