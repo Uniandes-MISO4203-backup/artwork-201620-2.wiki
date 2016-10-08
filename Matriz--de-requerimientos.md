@@ -26,3 +26,9 @@
 |R023 Qualify Artwork|Implementado|Adriana Marcela Osorio F.|||03/09/2016|
 |R024 Add like to Artist|Implementado|Luis Florez|||04/09/2016|
 |R025 Banner y Footer|Sin implementar|Adriana Marcela Osorio F.|||08/10/2016|
+|R026: Ver obras de arte como visitante|Sin implementar|Juan Beltran|||08/10/2016|
+|R027: Comentar y calificar obra de arte|Sin implementar|Luis Florez|||08/10/2016|
+|R028: Mejorar interfaz de usuario|Sin implementar|Carlos Felipe Agudelo|||08/10/2016|
+|R029: Ver obras por categoria o artista|Sin implementar|Luis Florez|||08/10/2016|
+|R030: Lista de deseos|Sin implementar|Carlos Felipe Agudelo|||08/10/2016|
+|R031: Administrar perfil del usuario|Sin implementar|Adriana Marcela Osorio F.|||08/10/2016|
