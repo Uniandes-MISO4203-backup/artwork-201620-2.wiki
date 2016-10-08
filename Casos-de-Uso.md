@@ -25,7 +25,7 @@
 * [R023 Qualify artwork](R023 Qualify Artwork)
 * [R024 Add like to Artist](R024 Add like to Artist)
 * [R025: Banner y Footer](R025: Banner y Footer)
-* [R026: Ver obras de arte como visitante](R026: Ver obras de arte como visitante)
+* [R026 Ver obras de arte como visitante](R026 Ver obras de arte como visitante)
 * [R027: Comentar y calificar obra de arte](R027: Comentar y calificar obra de arte)
 * [R028: Mejorar interfaz de usuario](R028: Mejorar interfaz de usuario)
 * [R029: Ver obras por categoria o artista](R029: Ver obras por categoria o artista)
