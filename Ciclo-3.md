@@ -47,8 +47,8 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 ## Estimación
 Responsable Luis
 
-## [Requerimientos Ciclo 3](Requerimientos Ciclo 3)
-Pendiente
+## Requerimientos Ciclo 3
+[Ver Requerimientos Ciclo 3](Requerimientos Ciclo 3)
 
 ## Plan de Calidad
 Responsable Juan Camilo
