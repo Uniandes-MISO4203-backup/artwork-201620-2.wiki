@@ -14,7 +14,7 @@ Al final del ciclo 3, se espera que el grupo haya mejorado su estimación de tar
 
 ## Identificación de Riesgos y Estrategias de Mitigación
 
-**1. Si los integrantes del equipo no tienen una definición clara del alcance de los requerimientos asignados, entonces se crearan funcionalidades incompletas, que no cumplen con las expectativas del cliente. 
+**1. Si los integrantes del equipo no tienen una definición clara del alcance de los requerimientos asignados, entonces se crearan funcionalidades incompletas, que no cumplen con las expectativas del cliente. ** <br>
 **Mitigación:**<br>
 * Se deberá realizar una reunión con los integrantes del equipo en donde se discutan los requerimientos a realizar en el ciclo.
 * Cada integrante del equipo deberá documentar los requerimientos asignados en la wiki, en donde se incluya el caso de uso detallado, que permita identificar el alcance del requerimiento.
