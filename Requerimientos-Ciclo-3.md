@@ -40,8 +40,16 @@ Descripción breve<br>
 
 **[Ver Caso de Uso](Caso de uso ##)**
 
-## R0XX: Nombre del requerimiento
-**Responsable:** Nombre del responsable <br>
+## R030: Lista de deseos
+**Responsable:** Carlos <br>
 **Descripción:** 
-Descripción breve<br>
+
+**[Ver Caso de Uso](Caso de uso ##)**
+
+
+
+## R031: Administrar perfil del usuario
+**Responsable:** Adriana <br>
+**Descripción:** 
+
 **[Ver Caso de Uso](Caso de uso ##)**
