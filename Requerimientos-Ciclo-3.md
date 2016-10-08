@@ -1,5 +1,7 @@
-## Requerimientos Ciclo 3
+# Requerimientos Ciclo 3
 
-### Requerimiento XX
-
-[Ver Caso de Uso](Caso de uso ##)
+## R0XX: Nombre del requerimiento
+**Responsable:** Nombre del responsable <br>
+**Descripción:** 
+* Descripción breve
+**[Ver Caso de Uso](Caso de uso ##)**
