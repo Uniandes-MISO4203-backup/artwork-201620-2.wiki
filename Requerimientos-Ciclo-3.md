@@ -1,11 +1,11 @@
 # Requerimientos Ciclo 3
 
 
-## R025: Banner y Footer
-**Responsable:** Adriana <br>
-**Descripción:** 
+## R025: Agregar Banner y Footer a la galeria de arte
+**Responsable:** Adriana Marcela Osorio Fernández<br>
+**Descripción:** En la aplicación de la galería de arte se debe incluir un Banner y un Footer que incluya el nombre y logo de la compañía e información relevante.
 Descripción breve<br>
-**[Ver Caso de Uso](Caso de uso ##)**
+**[Ver Caso de Uso](R025 Agregar Banner y Footer)**
 
 
 
