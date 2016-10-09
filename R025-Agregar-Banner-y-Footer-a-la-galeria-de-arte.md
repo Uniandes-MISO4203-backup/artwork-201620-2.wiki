@@ -4,7 +4,7 @@
 |Nombre caso de uso:| Agregar Banner y Footer a la galería de arte |
 |Autor: | Adriana Marcela Osorio Fernández |
 |Actores:| Client, Invitado, Artista y Administrador|
-|Resumen:| 1. El actor puede ingresar a la aplicación e independiente de la pantalla en la que se encuentre debe poder observar un header con el logo de la companía, y un footer con información relevante de la galería de arte. |
+|Resumen:| El actor puede ingresar a la aplicación e independiente de la pantalla en la que se encuentre debe poder observar un header con el logo de la companía, y un footer con información relevante de la galería de arte. |
 |Precondición: | Ninguna|
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación, no es necesario estar autenticado. |
 |                        | 2. El usuario pude ver en la parte superior de la pantalla el logo de la compañía. |
