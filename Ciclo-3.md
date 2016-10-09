@@ -51,7 +51,7 @@ Responsable Luis
 [Ver Requerimientos Ciclo 3](Requerimientos Ciclo 3)
 
 ## Plan de Calidad
-Responsable Juan Camilo
+[Ver Plan Calidad Ciclo 3](Plan Calidad Ciclo 3)
 
 ## Presentación
 Todos
