@@ -1,3 +1,4 @@
+|  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R025 |
 |Nombre caso de uso:| Agregar Banner y Footer a la galería de arte |
