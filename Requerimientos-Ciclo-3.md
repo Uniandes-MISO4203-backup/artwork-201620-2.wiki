@@ -9,10 +9,10 @@
 
 
 ## R026: Ver obras de arte como visitante
-**Responsable:** Juan Camilo <br>
+**Responsable:** Juan Beltran<br>
 **Descripción:** 
 Permitir a usuarios "visitantes" que no estén autenticados en la aplicación, ver las obras de arte que vende la galería.<br>
-**[Ver Caso de Uso](Caso de uso ##)**
+**[Ver Caso de Uso](R026 Ver obras de arte como visitante)**
 
 
 ## R027: Comentar y calificar obra de arte
