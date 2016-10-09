@@ -6,11 +6,11 @@ Definición de las estrategias basadas en la utilización de las métricas de So
 ## Estrategia
 Cada integrante del equipo tendrá la responsabilidad de seguir y cumplir durante el desarrollo de sus requerimientos con los perfiles de calidad definidos para la evaluación de la calidad del código en SonarQueb:
 
-[Perfiles Java](http://157.253.238.75:9000/coding_rules#qprofile=java-sonar-way-86611|activation=true)
+[Perfiles Java]()
 
-[Perfiles JavaScript](http://157.253.238.75:9000/coding_rules#qprofile=js-sonar-way-47092|activation=true)
+[Perfiles JavaScript]()
 
-[Perfiles CSS](http://157.253.238.75:9000/coding_rules#qprofile=css-sonar-way-89955|activation=true)
+[Perfiles CSS]()
 
 También deberá construir las pruebas de unidad y de servicios correspondientes a la funcionalidad en desarrollo.
 Con el fin de poder realizar el seguimiento continuo del cumplimento de los perfiles de calidad y las pruebas de unidad y servicios, es necesario que al finalizar el desarrollo de una tarea correspondiente al requerimiento en curso, los cambios sean integrados (merge) a la rama principal del proyecto en Github. De esta forma el sistema de integración continua, ejecutará las pruebas de Unidad y Servicios sobre el nuevo código fuente y posteriormente se podrán evaluar los perfiles de calidad por medio de SonarQueb.
@@ -36,3 +36,9 @@ Esta métrica indica en qué porcentaje el código fuente analizado se encuentra
 Esta métrica muestra el historial de evolución de las incidencias (Bugs + Vulnerabilidades + Code Smells) en el código.
 ###Deuda Técnica
 Corresponde Costo creciente en días a pagar por haber hecho implementado un código pobre.
+
+##Estado de la evaluación de calidad del proyecto antes iniciar el ciclo 3 de desarrollo.
+
+![](https://github.com/jcbeltranb/img/blob/master/ciclo2_1.png)
+
+![](https://github.com/jcbeltranb/img/blob/master/ciclo2_2.png)
