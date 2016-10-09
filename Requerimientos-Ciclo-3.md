@@ -3,7 +3,7 @@
 
 ## R025: Agregar Banner y Footer a la galeria de arte
 **Responsable:** Adriana Marcela Osorio Fernández<br>
-**Descripción:** En la aplicación de la galería de arte se debe incluir un Banner y un Footer que incluya el nombre y logo de la compañía e información relevante.<br>
+**Descripción:** En la aplicación de la galería de arte se debe incluir un Banner y un Footer que incluya el nombre y logo de la compañía e información relevante de la galería de arte.<br>
 **[Ver Caso de Uso](R025 Agregar Banner y Footer)**
 
 
