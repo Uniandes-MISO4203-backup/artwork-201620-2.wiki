@@ -6,17 +6,18 @@ Definición de las estrategias basadas en la utilización de las métricas de So
 ## Estrategia
 Cada integrante del equipo tendrá la responsabilidad de seguir y cumplir durante el desarrollo de sus requerimientos con los perfiles de calidad definidos para la evaluación de la calidad del código en SonarQueb:
 
-[Perfiles Java]()
+[Perfiles Java](http://157.253.238.75:9000/coding_rules#qprofile=java-sonar-way-86611|activation=true)
 
-[Perfiles JavaScript]()
+[Perfiles JavaScript](http://157.253.238.75:9000/coding_rules#qprofile=js-sonar-way-47092|activation=true)
 
-[Perfiles CSS]()
+[Perfiles CSS](http://157.253.238.75:9000/coding_rules#qprofile=css-sonar-way-89955|activation=true)
 
 También deberá construir las pruebas de unidad y de servicios correspondientes a la funcionalidad en desarrollo.
 Con el fin de poder realizar el seguimiento continuo del cumplimento de los perfiles de calidad y las pruebas de unidad y servicios, es necesario que al finalizar el desarrollo de una tarea correspondiente al requerimiento en curso, los cambios sean integrados (merge) a la rama principal del proyecto en Github. De esta forma el sistema de integración continua, ejecutará las pruebas de Unidad y Servicios sobre el nuevo código fuente y posteriormente se podrán evaluar los perfiles de calidad por medio de SonarQueb.
 
-El líder de calidad será el responsable de revisar cada vez que se realice un cambio sobre la rama ‘master’ del proyecto, que la herramienta de integración continua ‘Travis’ no esté generando errores de  que las métricas de calidad generadas a partir de SonarQueb en ningún momento se degraden y que la deuda técnica nunca aumente, de encontrarse algún problema o “issue” nuevo que degrade la calificación, el líder técnico podrá resolver directamente el problema dentro del código o si él requiere el trabajo de la persona que desarrollo el código que generó el problema, creará una tarea en TeamWork  relacionada a la corrección del código para superar el problema reportado.
-Las métricas a revisar son las siguientes:
+El líder de calidad será el responsable de revisar cada vez que se realice un cambio sobre la rama ‘master’ del proyecto, que la herramienta de integración continua ‘Travis’ no esté generando errores, que las métricas de calidad generadas a partir de SonarQueb en ningún momento se degraden y que la deuda técnica nunca aumente, de encontrarse algún problema o “issue” nuevo que degrade la calificación, el líder técnico podrá resolver directamente el problema dentro del código o si él requiere el trabajo de la persona que desarrollo el código que generó el problema, creará una tarea en TeamWork  relacionada a la corrección del código para superar el problema reportado.
+
+Las métricas a tener en cuenta para la evaluación de al calidad del código son las siguientes:
 
 ###Métrica - Reliability
 Esta métrica corresponde a la confiabilidad del código y está basada en los tipos de errores (bugs) encontrados en el código.
@@ -41,4 +42,4 @@ Corresponde Costo creciente en días a pagar por haber hecho implementado un có
 
 ![](https://github.com/jcbeltranb/img/blob/master/ciclo2_1.png)
 
-![](https://github.com/jcbeltranb/img/blob/master/ciclo2_2.png)
+![](https://github.com/jcbeltranb/img/blob/master/ciclo2_1.png)
