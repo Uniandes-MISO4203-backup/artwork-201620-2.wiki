@@ -4,7 +4,7 @@
 |Nombre caso de uso:| Administrar perfil del usuario |
 |Autor: | Adriana Marcela Osorio Fernández |
 |Actores:| Cliente, Artista, Administrador |
-|Resumen:| El actor autenticado en la aplicación, puede ver el icono de Información del Perfil y al dar clic sobre este, puede ver la información detallada de su perfil. |
+|Resumen:| El actor se encuentra autenticado en la aplicación, puede ver el icono de Información del Perfil, al presionar el icono puede ver la información detallada de su perfil. |
 |Precondición: | El actor debe estar autenticado en la aplicación |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. El actor puede ver el icono del perfil, en la parte superior de la pantalla. |
