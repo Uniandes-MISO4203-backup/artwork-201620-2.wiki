@@ -51,4 +51,4 @@ Permitir a usuarios "visitantes" que no estén autenticados en la aplicación, v
 **Responsable:** Adriana <br>
 **Descripción:** Se debe incluir dentro de la aplicación de la galería de arte, una opción (botón) en la que el usuario (autenticado) de click y pueda ver la información detallada de su perfil.
 
-**[Ver Caso de Uso](Caso de uso ##)**
+**[Ver Caso de Uso](R031 Administrar perfil del usuario)**
