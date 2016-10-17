@@ -27,7 +27,7 @@ Permitir a usuarios "visitantes" que no estén autenticados en la aplicación, v
 
 ## R028: Mejorar interfaz de usuario
 **Responsable:** Carlos <br>
-**Descripción:** 
+**Descripción:** Se desea mejorar el look and feel de la aplicación además de mejorar su navegabilidad
 
 **[Ver Caso de Uso](Caso de uso ##)**
 
@@ -41,7 +41,7 @@ Permitir a usuarios "visitantes" que no estén autenticados en la aplicación, v
 
 ## R030: Lista de deseos
 **Responsable:** Carlos <br>
-**Descripción:** 
+**Descripción:** Un cliente puede añadir una obra de arte a su lista de deseos
 
 **[Ver Caso de Uso](Caso de uso ##)**
 
