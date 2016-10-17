@@ -29,8 +29,6 @@ Permitir a usuarios "visitantes" que no estén autenticados en la aplicación, v
 **Responsable:** Carlos <br>
 **Descripción:** Se desea mejorar el look and feel de la aplicación además de mejorar su navegabilidad
 
-**[Ver Caso de Uso](Caso de uso ##)**
-
 
 ## R029: Ver obras por categoria o artista
 **Responsable:** Luis Florez<br>
