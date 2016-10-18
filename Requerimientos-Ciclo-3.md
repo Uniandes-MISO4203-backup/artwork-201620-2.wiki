@@ -47,6 +47,6 @@ Permitir a usuarios "visitantes" que no estén autenticados en la aplicación, v
 
 ## R031: Administrar perfil del usuario
 **Responsable:** Adriana Marcela Osorio Fernandez<br>
-**Descripción:** Ya se encuentra dentro de la galería de arte, la opción (botón) en la que el usuario (autenticado) da click y pueda ver la información de su perfil. Este requerimiento se debe completar, para que se incluya la información detallada. 
+**Descripción:** Ya se encuentra dentro de la galería de arte, la opción (botón) en la que el usuario (autenticado) da click y pueda ver la información de su perfil. Este requerimiento se debe completar, para que se incluya la información detallada del usuario. 
 
 **[Ver Caso de Uso](R031 Administrar perfil del usuario)**
