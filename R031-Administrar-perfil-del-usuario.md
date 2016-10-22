@@ -10,7 +10,7 @@
 |                        | 2. El actor puede ver el icono del perfil, en la parte superior derecha de la pantalla y en el menú principal. |
 |                        | 3. El  actor da click en el icono del perfil. |
 |                        | 4. El sistema abre la pagina básica de perfil, donde se encuentra el nombre del actor y los botones Edit y Detail|
-|                        | 5. El actor da click en el botón detail y puede ver la información detallada de su perfil:Nombre, Apellidos, edad, dirección de correo electrónico, estado y rol. Adicionalmente para el rol de cliente se visualizaran los botones: Tarjeta de Credito, Lista de deseos y Mensajes y para el rol de Artista se visualizara el botón Obras de arte.|
+|                        | 5. El actor con rol de cliente da click en el botón detail y puede ver la información detallada de su perfil:Nombre, Apellidos, edad, dirección de correo electrónico, estado y rol. Adicionalmente se visualizaran los botones: Tarjeta de Credito, Lista de deseos y Mensajes|
 |                        | 5. El actor presiona el botón Tarjetas de Credito y se visualizan en la parte de abajo de la pantalla las tarjetas de crédito que el actor tenga registradas|
 |                        |  6. El actor presiona el botón lista de deseos y se visualiza en una nueva pantalla la lista de deseos con los items agregados por el cliente.|
 |                        |  7. El actor presiona el botón "Mensajes" y se visualiza en una nueva pantalla la lista de mensajes que el actor a enviado al administrador .|
