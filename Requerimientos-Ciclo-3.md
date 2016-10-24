@@ -44,9 +44,14 @@ Permitir a usuarios "visitantes" que no estén autenticados en la aplicación, v
 **[Ver Caso de Uso](Caso de uso ##)**
 
 
-
 ## R031: Administrar perfil del usuario
 **Responsable:** Adriana Marcela Osorio Fernandez<br>
 **Descripción:** Complementar la interfaz de visualización del perfil del usuario, agregando: estilos acorde a la galería, información adicional de la cuenta del usuario y personalización de la pantalla, para lograr una mejor interacción del usuario. 
 
 **[Ver Caso de Uso](R031 Administrar perfil del usuario)**
+
+## R032: Crear datos iniciales de prueba 
+**Responsable:** Juan Beltran<br>
+**Descripción:** 
+Crear datos iniciales de prueba (mockaro) para que cuando se ejecute la aplicación haya elementos de todos los conceptos.<br>
+**[Ver Caso de Uso](R032 Crear datos iniciales de prueba)**
