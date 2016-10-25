@@ -14,8 +14,8 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ### Valor ganado
 ![](http://i.imgur.com/IhGGDsU.png)
 ### Productividad del equipo
-*2514 LOC por ciclo
-*15% de diferencia entre el tiempo estimado y el tiempo real (Se tomó 15% más de lo planeado)
+* 2514 Lineas de código por ciclo
+* 15% de diferencia entre el tiempo estimado y el tiempo real (Se tomó 15% más de lo planeado)
 
 ## 5. Reflexión estrella de mar
 ### 5.1 Reflexión estrella de Carlos Felipe Agudelo
