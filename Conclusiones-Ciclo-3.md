@@ -48,3 +48,5 @@ Juan Camilo:
 ### 5.5 Reflexión estrella de Mar Grupal
 ![](http://i.imgur.com/4kWS6s6.png)
 ## 6. Plan de mejora
+
+** Revisar más frecuentemente moodel, actualizar continuamente las actividades y medir su progreso, hacer ajustes si se considera necesario.
