@@ -31,11 +31,12 @@ Juan Camilo:
 
 
 ### 5.3 Reflexión estrella de Adriana Marcela Osorio
-**Mas de:** <br>
-**Menos de:**<br>
-**Dejar de hacer:** <br>
-**Seguir Haciendo:**<br>
-**Empezar a hacer:** <br>
+**Mas de:** Realizar pruebas funcionales después de la integración de los requerimientos<br>
+**Menos de:** Subir código con errores al repositorio<br>
+**Dejar de hacer:** Aclarar a tiempo con el cliente las inquietudes generadas<br>
+**Seguir Haciendo:**Cumplir con las tareas asignadas, y terminar a tiempo los requerimientos. <br>
+**Empezar a hacer:** Hacer estimaciones teniendo en cuenta posibles impedimentos técnicos que se puedan encontrar<br>
+
 
 
 ### 5.4 Reflexión estrella de Juan Camilo Beltran
