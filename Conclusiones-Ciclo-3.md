@@ -16,11 +16,11 @@ Juan Camilo:
 
 ## 5. Reflexión estrella de mar
 ### 5.1 Reflexión estrella de Carlos Felipe Agudelo
-**Mas de:** <br>
-**Menos de:** <br>
-**Dejar de hacer:** <br>
-**Seguir Haciendo:**<br>
-**Empezar a hacer:** 
+**Mas de:** Correcciones oportunas de defectos en SonarQube <br>
+**Menos de:** Dejar acumular responsabilidades <br>
+**Dejar de hacer:** Cambios bruscos sin pruebas suficientes <br>
+**Seguir Haciendo:** Dedicación alta al proyecto <br>
+**Empezar a hacer:** Seguimiento a líderes
 
 ### 5.2 Reflexión estrella de Luis Florez
 **Mas de:** .<br>
