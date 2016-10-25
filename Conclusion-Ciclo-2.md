@@ -27,7 +27,7 @@ Juan Camilo:
 **Menos de:**<br>
 **Dejar de hacer:** <br>
 **Empezar a hacer:** <br>
-Asignar un responsable para revisar sonar
+
 
 
 ### 5.3 Reflexión estrella de Adriana Marcela Osorio
@@ -36,7 +36,7 @@ Asignar un responsable para revisar sonar
 **Dejar de hacer:** <br>
 **Seguir Haciendo:**<br>
 **Empezar a hacer:** <br>
-Revisar la cobertura de las pruebas unitarias, para superar el 80%
+
 
 ### 5.4 Reflexión estrella de Juan Camilo Beltran
 **Mas de:**<br>
