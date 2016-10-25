@@ -3,7 +3,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 2. Análisis resultados de la encuestas (individual)
 ## 3. Métricas de producto
-![](http://i.imgur.com/9Fe85fx.png)
+![]()
    
 ## 4. Métricas de proceso
 Luis:
@@ -38,14 +38,13 @@ Juan Camilo:
 **Empezar a hacer:** Hacer estimaciones teniendo en cuenta posibles impedimentos técnicos que se puedan encontrar<br>
 
 
-
 ### 5.4 Reflexión estrella de Juan Camilo Beltran
-**Mas de:**<br>
-**Menos de:** <br>
-**Dejar de hacer:** <br>
-**Seguir Haciendo:** <br>
-**Empezar a hacer:** 
+**Mas de:** Pruebas funcionales<br>
+**Menos de:** Registrar de forma tardía tareas en TeamWork<br>
+**Dejar de hacer:** Incluir código que genera issues y deuda técnica<br>
+**Seguir Haciendo:** Aumentar cobertura de código con pruebas automatizadas<br>
+**Empezar a hacer:** Revisión de pares en implementación de requerimientos
 
 ### 5.5 Reflexión estrella de Mar Grupal
-![](http://i.imgur.com/PAgRhQm.png)
+![]()
 ## 6. Plan de mejora
