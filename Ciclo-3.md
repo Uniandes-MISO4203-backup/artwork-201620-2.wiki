@@ -53,7 +53,7 @@ Responsable Luis
 ## Plan de Calidad
 [Ver Plan Calidad Ciclo 3](Plan Calidad Ciclo 3)
 
-## Presentación
+## Presentación entrega final de ciclo
 [Ver Presentacion](https://docs.google.com/presentation/d/1OEqIBIkbq3vYNLGImd0D5a4EsQcx_uOG3r7ZfDcbVdM/edit#slide=id.g17c7705298_0_394)
 
 ## Conclusiones Ciclo3
