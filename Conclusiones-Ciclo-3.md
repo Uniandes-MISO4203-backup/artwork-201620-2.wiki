@@ -26,7 +26,7 @@ Juan Camilo:
 **Mas de:** Pruebas unitarias.<br>
 **Menos de:** Revisiones superficiales del producto.<br>
 **Seguir Haciendo:**Reuniones cortas. Commits frecuentes y merges frecuentes.<br>
-**Dejar de hacer:** <br>
+**Dejar de hacer:** Cambios que afecten los requerimientos de los demás sin antes avisar<br>
 **Empezar a hacer:** Considerar todas las tareas posibles, cierre del ciclo, monitoreo, estadísticas, etc. Y dejar espacio para tareas improvistas.<br>
 
 
