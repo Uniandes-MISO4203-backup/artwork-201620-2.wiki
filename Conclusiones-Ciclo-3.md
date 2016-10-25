@@ -49,4 +49,5 @@ Juan Camilo:
 ![](http://i.imgur.com/4kWS6s6.png)
 ## 6. Plan de mejora
 
-** Revisar más frecuentemente moodel, actualizar continuamente las actividades y medir su progreso, hacer ajustes si se considera necesario.
+*  Revisar más frecuentemente moodel, actualizar continuamente las actividades y medir su progreso, hacer ajustes si se considera necesario.
+* Antes de hacer modificaciones y proponer requerimientos considerar como esto afecta a los demás requerimientos, comentar con los demás integrantes del grupo.
