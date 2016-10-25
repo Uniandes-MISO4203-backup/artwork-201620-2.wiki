@@ -3,7 +3,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 2. Análisis resultados de la encuestas (individual)
 ## 3. Métricas de producto
-![]()
+![](http://i.imgur.com/9Fe85fx.png)
    
 ## 4. Métricas de proceso
 Luis:
