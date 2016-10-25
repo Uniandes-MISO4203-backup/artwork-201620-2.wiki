@@ -23,11 +23,11 @@ Juan Camilo:
 **Empezar a hacer:** Seguimiento a líderes
 
 ### 5.2 Reflexión estrella de Luis Florez
-**Mas de:** .<br>
-**Menos de:**<br>
+**Mas de:** Pruebas unitarias.<br>
+**Menos de:** Revisiones superficiales del producto.<br>
+**Seguir Haciendo:**Reuniones cortas. Commits frecuentes y merges frecuentes.<br>
 **Dejar de hacer:** <br>
-**Empezar a hacer:** <br>
-
+**Empezar a hacer:** Considerar todas las tareas posibles, cierre del ciclo, monitoreo, estadísticas, etc. Y dejar espacio para tareas improvistas.<br>
 
 
 ### 5.3 Reflexión estrella de Adriana Marcela Osorio
