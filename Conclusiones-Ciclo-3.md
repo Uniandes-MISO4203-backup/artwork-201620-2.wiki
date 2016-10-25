@@ -46,5 +46,5 @@ Juan Camilo:
 **Empezar a hacer:** Revisión de pares en implementación de requerimientos
 
 ### 5.5 Reflexión estrella de Mar Grupal
-![](http://imgur.com/a/zF0b1)
+![](blob:http://imgur.com/7fb9faeb-91ad-4652-88e2-bb672b5852b8)
 ## 6. Plan de mejora
