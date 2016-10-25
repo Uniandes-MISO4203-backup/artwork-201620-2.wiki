@@ -45,7 +45,7 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 * El líder de calidad estará en capacidad de solicitar al integrante del equipo la mejora en la calidad del código implementado, con el fin de corregir las issses generadas o aumentar la cobertura de pruebas del código.
 
 ## Estimación
-Responsable Luis
+Se realiza estimación a juicio de expertos y estimación basados en la técnica de puntos de función. El tiempo estimado de cada requerimiento esta segmentado por tareas en teamwork.
 
 ## Requerimientos Ciclo 3
 [Ver Requerimientos Ciclo 3](Requerimientos Ciclo 3)
