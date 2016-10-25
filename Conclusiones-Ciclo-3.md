@@ -46,7 +46,13 @@ Juan Camilo:
 **Empezar a hacer:** Revisión de pares en implementación de requerimientos
 
 ### 5.5 Reflexión estrella de Mar Grupal
+**Cambios en la interfaz de usuario: ** Se incluye un nuevo estilo visual a la aplicación, enfocado en el tema principal de "Galería de Arte". El proceso de ajuste implica alto esfuerzo ya que la aplicación esta usando la librería ng-crud, y debe ser reemplazado por plantillas propias, que se puedan modificar al gusto para obtener el diseño deseado.
+**La trazabilidad de los requerimientos: ** Gracias a la documentación registrada en la wiki, y al uso de teamwork y git como repositorio, es posible llevar una trazabilidad de los requerimientos y hacer un seguimiento constante.
+**La planeación y seguimiento del ciclo: ** La planeación del ciclo fue acertada, a pesar de que en algunos casos el esfuerzo realizado fue mayor al estimado, se logró cumplir con los objetivos comprometidos dada la capacidad del equipo.
+
 ![](http://i.imgur.com/4kWS6s6.png)
+
+
 ## 6. Plan de mejora
 
 *  Revisar más frecuentemente moodel, actualizar continuamente las actividades y medir su progreso, hacer ajustes si se considera necesario.
