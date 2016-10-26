@@ -28,8 +28,8 @@
 |R025 Banner y Footer|Implementado|Adriana Marcela Osorio F.|||08/10/2016|
 |R026: Ver obras de arte como visitante|Implementado|Juan Beltran|||08/10/2016|
 |R027: Comentar y calificar obra de arte|Implementado|Luis Florez|||08/10/2016|
-|R028: Mejorar interfaz de usuario|Implementado|Carlos Felipe Agudelo|||08/10/2016|
-|R029: Ver obras por categoria o artista|Implementado|Luis Florez|||08/10/2016|
-|R030: Lista de deseos|Implementado|Carlos Felipe Agudelo|||08/10/2016|
-|R031: Administrar perfil del usuario|Implementado|Adriana Marcela Osorio F.|||08/10/2016|
-|R032: Crear datos iniciales de prueba (mockaro) |Implementado|Juan Beltran|||08/10/2016|
+|R028: Mejorar interfaz de usuario|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F||08/10/2016|
+|R029: Ver obras por categoria o artista|Implementado|Luis Florez|Adriana Marcela Osorio F||08/10/2016|
+|R030: Lista de deseos|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F||08/10/2016|
+|R031: Administrar perfil del usuario|Implementado|Adriana Marcela Osorio F.|Adriana Marcela Osorio F||08/10/2016|
+|R032: Crear datos iniciales de prueba (mockaro) |Implementado|Juan Beltran|Adriana Marcela Osorio F||08/10/2016|
