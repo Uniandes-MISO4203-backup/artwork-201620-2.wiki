@@ -25,9 +25,9 @@
 |R022 Post a comment|Implementado|Carlos Felipe Agudelo|||03/09/2016|
 |R023 Qualify Artwork|Implementado|Adriana Marcela Osorio F.|||03/09/2016|
 |R024 Add like to Artist|Implementado|Luis Florez|||04/09/2016|
-|R025 Banner y Footer|Implementado|Adriana Marcela Osorio F.|||08/10/2016|
-|R026: Ver obras de arte como visitante|Implementado|Juan Beltran|||08/10/2016|
-|R027: Comentar y calificar obra de arte|Implementado|Luis Florez|||08/10/2016|
+|R025 Banner y Footer|Implementado|Adriana Marcela Osorio F.|Adriana Marcela Osorio F||08/10/2016|
+|R026: Ver obras de arte como visitante|Implementado|Juan Beltran|Adriana Marcela Osorio F||08/10/2016|
+|R027: Comentar y calificar obra de arte|Implementado|Luis Florez|Adriana Marcela Osorio F||08/10/2016|
 |R028: Mejorar interfaz de usuario|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F||08/10/2016|
 |R029: Ver obras por categoria o artista|Implementado|Luis Florez|Adriana Marcela Osorio F||08/10/2016|
 |R030: Lista de deseos|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F||08/10/2016|
