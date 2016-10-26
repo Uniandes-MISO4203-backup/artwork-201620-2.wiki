@@ -17,19 +17,19 @@
 |R013 Add items to wishList|Implementado |  || |
 |R014 Delete items to wishList|Implementado | | | |
 |R015 Get wishList|Implementado ||  | |
-|R016 Search artist|Implementado|Carlos Felipe Agudelo|||25/08/2016|
-|R017 Add nationality to artist|Implementado|Adriana Marcela Osorio F.|||24/08/2016|
-|R018 Add age to Client|Implementado|Luis Florez|||26/08/2016|
-|R019 Add Credit Cards to Client|Implementado|Juan Beltran|||27/08/2016|
-|R021 Send messages to administrators|Implementado|Juan Beltran|||27/08/2016|
-|R022 Post a comment|Implementado|Carlos Felipe Agudelo|||03/09/2016|
-|R023 Qualify Artwork|Implementado|Adriana Marcela Osorio F.|||03/09/2016|
-|R024 Add like to Artist|Implementado|Luis Florez|||04/09/2016|
-|R025 Banner y Footer|Implementado|Adriana Marcela Osorio F.|Adriana Marcela Osorio F||08/10/2016|
-|R026: Ver obras de arte como visitante|Implementado|Juan Beltran|Adriana Marcela Osorio F||08/10/2016|
-|R027: Comentar y calificar obra de arte|Implementado|Luis Florez|Adriana Marcela Osorio F||08/10/2016|
-|R028: Mejorar interfaz de usuario|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F||08/10/2016|
-|R029: Ver obras por categoria o artista|Implementado|Luis Florez|Adriana Marcela Osorio F||08/10/2016|
-|R030: Lista de deseos|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F||08/10/2016|
-|R031: Administrar perfil del usuario|Implementado|Adriana Marcela Osorio F.|Adriana Marcela Osorio F||08/10/2016|
-|R032: Crear datos iniciales de prueba (mockaro) |Implementado|Juan Beltran|Adriana Marcela Osorio F||08/10/2016|
+|R016 Search artist|Implementado|Carlos Felipe Agudelo||Ciclo 1|25/08/2016|
+|R017 Add nationality to artist|Implementado|Adriana Marcela Osorio F.||Ciclo 1|24/08/2016|
+|R018 Add age to Client|Implementado|Luis Florez||Ciclo 1|26/08/2016|
+|R019 Add Credit Cards to Client|Implementado|Juan Beltran||Ciclo 2|27/08/2016|
+|R021 Send messages to administrators|Implementado|Juan Beltran||Ciclo 2|27/08/2016|
+|R022 Post a comment|Implementado|Carlos Felipe Agudelo||Ciclo 2|03/09/2016|
+|R023 Qualify Artwork|Implementado|Adriana Marcela Osorio F.||Ciclo 2|03/09/2016|
+|R024 Add like to Artist|Implementado|Luis Florez||Ciclo 2|04/09/2016|
+|R025 Banner y Footer|Implementado|Adriana Marcela Osorio F.|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
+|R026: Ver obras de arte como visitante|Implementado|Juan Beltran|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
+|R027: Comentar y calificar obra de arte|Implementado|Luis Florez|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
+|R028: Mejorar interfaz de usuario|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
+|R029: Ver obras por categoria o artista|Implementado|Luis Florez|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
+|R030: Lista de deseos|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
+|R031: Administrar perfil del usuario|Implementado|Adriana Marcela Osorio F.|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
+|R032: Crear datos iniciales de prueba (mockaro) |Implementado|Juan Beltran|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
