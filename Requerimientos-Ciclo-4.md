@@ -33,5 +33,5 @@
 
 ## R038: Ver nuevas adquisiciones
 **Responsable:** Luis Florez<br>
-**Descripción:** <br>
+**Descripción:** Cualquier usuario puede ver las nuevas adquisiciones(obras) que hay.<br>
 **[Ver Caso de Uso](R038 Ver nuevas adquisiciones)**
