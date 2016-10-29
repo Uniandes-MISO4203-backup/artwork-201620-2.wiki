@@ -33,7 +33,6 @@
 |R030: Lista de deseos|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
 |R031: Administrar perfil del usuario|Implementado|Adriana Marcela Osorio F.|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
 |R032: Crear datos iniciales de prueba (mockaro) |Implementado|Juan Beltran|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
-
 |R033: Artista, registrar obras |Sin implementar|Adriana Marcela Osorio F.||Ciclo 4|--/11/2016|
 |R034: Ver detalle de obra |Sin implementar|Carlos Felipe Agudelo||Ciclo 4|--/11/2016|
 |R035: Carrito de compras, agregar obras |Sin implementar|Juan Beltran||Ciclo 4|--/11/2016|
