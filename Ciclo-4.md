@@ -47,7 +47,7 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 ## Estimación
 Se realiza estimación a juicio de expertos y estimación basados en la técnica de puntos de función. El tiempo estimado de cada requerimiento esta segmentado por tareas en teamwork.
 
-## Requerimientos Ciclo 3
+## Requerimientos Ciclo 4
 [Ver Requerimientos Ciclo 4](Requerimientos Ciclo 4)
 
 ## Plan de Calidad
