@@ -17,19 +17,19 @@
 ## R035: Carrito de compras, agregar obras 
 **Responsable:** Juan Beltran<br>
 **Descripción:** <br>
-**[Ver Caso de Uso](R035 Carrito de compras, agregar obras) **
+**[Ver Caso de Uso](R035 Carrito de compras, agregar obras)**
 
 
 ## R036: Comprar obras de arte
 **Responsable:**  <br>
 **Descripción:** <br>
-**[Ver Caso de Uso](R036 Comprar obras de arte) **
+**[Ver Caso de Uso](R036 Comprar obras de arte)**
 
 
 ## R037: Editar Trayectoria del Artista
 **Responsable:**  <br>
 **Descripción:** <br>
-**[Ver Caso de Uso](R037 Editar Trayectoria del Artista) **
+**[Ver Caso de Uso](R037 Editar Trayectoria del Artista)**
 
 ## R038: Ver nuevas adquisiciones
 **Responsable:** Luis Florez<br>
