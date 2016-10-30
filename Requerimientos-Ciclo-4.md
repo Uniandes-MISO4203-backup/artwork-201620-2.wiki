@@ -3,7 +3,7 @@
 
 ## R033: Artista, registrar obras
 **Responsable:** Adriana Marcela Osorio Fernández<br>
-**Descripción:** El artista ingresa sus obras para que puedan ser vistas, calificadas y compradas por los clientes. Para cumplir este objetivo es necesario que el artista pueda ingresar mas información de la obra: Descripción, Vídeo asociado, Fotos,Premios y otros lugares donde se han exhibido. <br>
+**Descripción:** El artista ingresa sus obras para que puedan ser vistas, calificadas y compradas por los clientes. Para cumplir este objetivo es necesario que el artista pueda ingresar mas información de la obra: Descripción, Vídeo asociado, Fotos,Premios y otros lugares donde se ha exhibido. <br>
 **[Ver Caso de Uso](R033 Artista, registrar obras)**
 
 
