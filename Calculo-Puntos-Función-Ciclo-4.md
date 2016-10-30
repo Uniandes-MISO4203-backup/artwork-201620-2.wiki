@@ -10,4 +10,4 @@
 ![Estimación](http://i.imgur.com/MkubHRE.png)
 
 ###Conclusiones
-De acuerdo a la experiencia en los ciclos anteriores, se ha determinado que para el desarrollo de los requerimientos el equipo tiene una capacidad de 50 horas, por lo tanto se negociará con el cliente la cantidad de requerimientos a realizar en el ciclo 4.
+De acuerdo a la experiencia en los ciclos anteriores, se ha determinado que para el desarrollo de los requerimientos el equipo tiene una capacidad de 50 horas, que se reparten en 4 semanas y 4 personas, por lo tanto se negociará con el cliente la cantidad de requerimientos a realizar en el ciclo 4.
