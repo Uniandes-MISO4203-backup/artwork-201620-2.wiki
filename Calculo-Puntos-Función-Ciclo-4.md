@@ -6,4 +6,6 @@
 ### Total Puntos Función
 ![Total puntos función](http://i.imgur.com/lOygwKI.png)
 
+###Tamaño del ciclo
+![Estimación](http://i.imgur.com/MkubHRE.png)
 
