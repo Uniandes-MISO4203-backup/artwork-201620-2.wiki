@@ -26,7 +26,7 @@ Si los integrantes del equipo no tienen una definición clara del alcance de los
 Si en el desarrollo de un requerimiento se encuentran dependencias con otros requerimientos asignados a otros miembros del equipo, se generaran retrasos en el desarrollo del requerimiento y los entregables del ciclo.<br>
 #### Mitigación:
 * Establecer una política de empezar a trabajar requerimientos en entregas parciales por capas de la arquitectura.
-* El inicio del ciclo se establecen los Hitos o entregas correspondientes a cada semana. 
+* Al inicio del ciclo se establecen los Hitos o entregas correspondientes a cada semana. 
 <br>
 
 ### Riesgo 3:
