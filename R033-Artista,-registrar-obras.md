@@ -11,6 +11,6 @@
 |                        | 3. El usuario Presiona el botón Detail. El usuario puede ver la información de su perfil.un viaje  llenando los campos del formulario de Artwork en la aplicación. |
 |                        |4. El usuario Presiona el botón Artworks de la barra. El usuario puede ver todas las obras de arte que ha ingresado en la aplicación |
 |                        |5. El usuario Presiona el botón Create de la barra de Artworks. El usuario ingresa toda la información en el formulario, incluyendo un vídeo asociado a la obra, una foto adicional, los premios, los lugares donde se ha exhibido entre otros. |
-|                        | 4. El usuario guarda la obra de arte seleccionando el boton _Save_ en el formulario. |
+|                        |6. El usuario guarda la obra de arte seleccionando el boton _Save_ en el formulario. |
 |Postcondición:| Se puede ver en el catálogo la nueva obra de arte|
 |Caminos de excepción: | |
