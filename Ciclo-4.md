@@ -24,7 +24,7 @@
 
 ### Riesgo 2:
 
-## Estimación
+## Estimación con Puntos de Función
 [Ver Calculo de Puntos de función del Ciclo 4](Calculo Puntos Función Ciclo 4)
 
 ## Requerimientos Ciclo 4
