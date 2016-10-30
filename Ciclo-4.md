@@ -15,14 +15,38 @@
 ## Identificación de Riesgos y Estrategias de Mitigación
 
 ### Riesgo 1:
-<br>
+Si los integrantes del equipo no tienen una definición clara del alcance de los requerimientos asignados, entonces se crearan funcionalidades incompletas, que no cumplen con las expectativas del cliente.<br>
 #### Mitigación:
-* 
-* 
-* 
+* Se deberá realizar una reunión con los integrantes del equipo en donde se discutan los requerimientos a realizar en el ciclo.
+* Cada integrante del equipo deberá documentar los requerimientos asignados en la wiki, en donde se incluya el caso de uso detallado, que permita identificar el alcance del requerimiento.
+* El líder de desarrollo del equipo revisará la documentación generada por cada integrante y validará si los alcances definidos en los Casos de Uso cumplen con la necesidad del cliente, en caso contrario solicitará las respectivas correcciones.
 <br>
 
 ### Riesgo 2:
+Si en el desarrollo de un requerimiento se encuentran dependencias con otros requerimientos asignados a otros miembros del equipo, se generaran retrasos en el desarrollo del requerimiento y los entregables del ciclo.<br>
+#### Mitigación:
+* Establecer una política de empezar a trabajar requerimientos en entregas parciales por capas de la arquitectura.
+* El inicio del ciclo se establecen los Hitos o entregas correspondientes a cada semana. 
+<br>
+
+### Riesgo 3:
+Si el equipo no realiza una estimación de tiempo/esfuerzo adecuada de los requerimientos entonces se podrían generar sobre esfuerzos por parte de los integrantes del equipo e incumplimiento en los entregables del ciclo.<br>
+#### Mitigación:
+* Como el equipo ya tiene un conocimiento previo de las capacidades de cada uno de sus integrantes, se realizará una reunión en la que se definirá la estimación de tiempo de cada uno de los requerimientos a juicio de expertos, en la que participen todos los integrantes del equipo y los tiempos se determinen de acuerdo a un consenso. El líder de planeación generará las tareas de cada uno de los requerimientos según los tiempos definidos y realizará seguimiento a sus compañeros para validar que lo estimado esté acorde con el esfuerzo invertido.
+* Para establecer el tamaño o dimensión de los requerimientos a implementar se utilizará el mecanismo o métrica de Puntos Funcionales, se tendrá en cuenta la experiencia en los ciclos anteriores para obtener una estadística de dimensión Vs tiempo de implementación para obtener la velocidad del equipo.
+<br>
+
+### Riesgo 4:
+Si los integrantes del equipo no realizan la construcción de los requerimientos con código de alta calidad entonces se aumentará la deuda técnica del proyecto y se tendría que invertir tiempo en el siguiente ciclo para su corrección.<br>
+#### Mitigación:
+* Cada uno de los integrantes como parte de sus compromisos debe verificar en Sonar, que el codigo realizado no genere issues y por lo tanto aumento en la deuda técnica.
+
+* Cada integrante del equipo tiene la responsabilidad de realizar las pruebas unitarias del codifico desarrollado.
+
+* El líder de calidad estará pendiente del tablero de Sonar y en caso de evidenciar aumento en la deuda técnica y/o en la cobertura de las pruebas deberá realizar los correctivos necesarios para eliminar las issues generadas.
+
+* El líder de calidad estará en capacidad de solicitar al integrante del equipo la mejora en la calidad del código implementado, con el fin de corregir las issues generadas o aumentar la cobertura de pruebas del código.
+
 
 ## Estimación con Puntos de Función
 [Ver Calculo de Puntos de función del Ciclo 4](Calculo Puntos Función Ciclo 4)
