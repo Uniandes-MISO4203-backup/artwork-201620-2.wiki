@@ -3,6 +3,7 @@
 [Ver Calculo de los puntos de función](https://drive.google.com/file/d/0BxIUAU9PiENtRXlBdlNDcmQ3alk/view?usp=sharing)
 
 ##Resultados
-[Total Puntos Funcion](http://i.imgur.com/lOygwKI.png)
+### Total Puntos Función
+![Total puntos función](http://i.imgur.com/lOygwKI.png)
 
 
