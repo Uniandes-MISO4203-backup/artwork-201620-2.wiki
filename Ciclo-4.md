@@ -25,7 +25,7 @@
 ### Riesgo 2:
 
 ## Estimación
-Se realiza estimación a juicio de expertos y estimación basados en la técnica de puntos de función. El tiempo estimado de cada requerimiento esta segmentado por tareas en teamwork.
+[Ver Calculo de Puntos de función del Ciclo 4](Calculo Puntos Función Ciclo 4)
 
 ## Requerimientos Ciclo 4
 [Ver Requerimientos Ciclo 4](Requerimientos Ciclo 4)
