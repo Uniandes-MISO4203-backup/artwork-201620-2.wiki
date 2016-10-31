@@ -1,16 +1,20 @@
-## Objetivos y Metricas
-### Objetivo 1:
+## Objetivos y Métricas
+### Objetivo 1: 
+Al finalizar el ciclo 4, se espera disminuir la deuda técnica de la aplicación en un 10% para que la aplicación resulte sostenible.
 
-### Métrica 1:
+### Métrica 1: 
+Disminución de deuda técnica=(1-Deuda técnica actual/Deuda técnica al final del ciclo)*100
 
-### Objetivo 2:
+### Objetivo 2: 
+Al finalizar el ciclo 4, se espera aumentar el cubrimiento de pruebas de la aplicación en un 5%, para que de esta forma la integración continua se facilite en la aplicación.
 
-### Métrica 2:
+### Métrica 2: 
+Diferencia en cubrimiento de pruebas=(1-Cubrimiento de pruebas actual/Cubrimiento de pruebas al final del ciclo)*100
 
-### Objetivo 3:
+### Objetivo 3: Al finalizar el ciclo 4, se espera que la aplicación reciba en promedio una apreciación favorable por usuarios sobre su estética.
 
 ### Métrica 3:
-
+Promedio de aprobación de la apariencia de la aplicación en una encuesta simple de 1 a 5
 
 ## Identificación de Riesgos y Estrategias de Mitigación
 
