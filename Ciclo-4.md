@@ -58,15 +58,15 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 
 #### Costo de Conformidad
 
-* Costo de prevención: Corresponde al costo incurrido en promover la calidad del proyecto.
+* Costo de prevención: Corresponde al costo incurrido en promover la calidad del proyecto, se o
 
 * Costo de detección: Corresponde al costo del proceso de pruebas de la aplicación.
 
 #### Costo de No-Conformidad
 
-* Costo de fallas internas: Corresponde al costo
+* Costo de fallas internas: Corresponde al costo de corrección de fallas antes de liberar la versión
 
-* Costo de fallas externas:
+* Costo de fallas externas: Corresponde al costo de corrección de errores después de haber liberado la versión
 
 ## Presentación entrega final de ciclo
 
