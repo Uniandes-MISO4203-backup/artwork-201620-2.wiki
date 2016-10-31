@@ -11,7 +11,8 @@ Al finalizar el ciclo 4, se espera aumentar el cubrimiento de pruebas de la apli
 ### Métrica 2: 
 Diferencia en cubrimiento de pruebas=(1-Cubrimiento de pruebas actual/Cubrimiento de pruebas al final del ciclo)*100
 
-### Objetivo 3: Al finalizar el ciclo 4, se espera que la aplicación reciba en promedio una apreciación favorable por usuarios sobre su estética.
+### Objetivo 3: 
+Al finalizar el ciclo 4, se espera que la aplicación reciba en promedio una apreciación favorable por usuarios sobre su estética.
 
 ### Métrica 3:
 Promedio de aprobación de la apariencia de la aplicación en una encuesta simple de 1 a 5
