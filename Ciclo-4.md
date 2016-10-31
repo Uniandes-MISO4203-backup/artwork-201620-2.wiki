@@ -54,8 +54,19 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 ## Requerimientos Ciclo 4
 [Ver Requerimientos Ciclo 4](Requerimientos Ciclo 4)
 
-## Plan de Calidad
+## Medición Costo de Calidad
 
+#### Costo de Conformidad
+
+* Costo de prevención: Corresponde al costo incurrido en promover la calidad del proyecto.
+
+* Costo de detección: Corresponde al costo del proceso de pruebas de la aplicación.
+
+#### Costo de No-Conformidad
+
+* Costo de fallas internas: Corresponde al costo
+
+* Costo de fallas externas:
 
 ## Presentación entrega final de ciclo
 
