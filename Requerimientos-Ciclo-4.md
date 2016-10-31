@@ -10,7 +10,7 @@
 
 ## R034: Ver detalle de obra
 **Responsable:** Carlos Felipe Agudelo<br>
-**Descripción:** <br>
+**Descripción:** El cliente puede ingresar a ver el detalle de una obra de arte, pudiendo ver videos, ver varias imágenes y otra información de la misma. <br>
 **[Ver Caso de Uso](R034 Ver detalle de obra)**
 
 
