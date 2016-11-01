@@ -16,7 +16,8 @@
 
 ## R035: Carrito de compras, agregar obras 
 **Responsable:** Juan Beltran<br>
-**Descripción:** <br>
+**Descripción:** El cliente podrá registrar en el carrito de compras las obras de arte que desea comprar.
+<br>
 **[Ver Caso de Uso](R035 Carrito de compras, agregar obras)**
 
 
