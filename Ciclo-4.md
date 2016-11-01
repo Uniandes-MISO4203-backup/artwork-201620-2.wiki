@@ -44,7 +44,7 @@ Si el equipo no realiza una estimación de tiempo/esfuerzo adecuada de los reque
 ### Riesgo 4:
 Si los integrantes del equipo no realizan la construcción de los requerimientos con código de alta calidad entonces se aumentará la deuda técnica del proyecto y se tendría que invertir tiempo en el siguiente ciclo para su corrección.<br>
 #### Mitigación:
-* Cada uno de los integrantes como parte de sus compromisos debe verificar en Sonar, que el codigo realizado no genere issues y por lo tanto aumento en la deuda técnica.
+* Cada uno de los integrantes como parte de sus compromisos debe verificar en Sonar, que el código realizado no genere issues y por lo tanto aumento en la deuda técnica.
 
 * Cada integrante del equipo tiene la responsabilidad de realizar las pruebas unitarias del codifico desarrollado.
 
@@ -52,6 +52,7 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 
 * El líder de calidad estará en capacidad de solicitar al integrante del equipo la mejora en la calidad del código implementado, con el fin de corregir las issues generadas o aumentar la cobertura de pruebas del código.
 
+* Se planeará la ejecución de revisiones de pares en la implementación de los requerimientos.
 
 ## Estimación con Puntos de Función
 [Ver Calculo de Puntos de función del Ciclo 4](Calculo Puntos Función Ciclo 4)
@@ -63,18 +64,17 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 
 #### Costo de Conformidad
 
-* Costo de prevención: Corresponde al costo incurrido en promover la calidad del proyecto, se o
+* Costo de prevención: Corresponde al costo incurrido en promover la calidad del proyecto. Se medirá determinando el tiempo requerido para completar las actividades relacionadas con la construcción de las pruebas de unidad y de servicios, adicionalmente el tiempo incurrido en diseño relacionado con manejo de estándares o definición de decisiones de arquitectura se incluirán acá.
 
-* Costo de detección: Corresponde al costo del proceso de pruebas de la aplicación.
+* Costo de detección: Corresponde al costo del proceso de pruebas de la aplicación. Este costo estará determinado por el tiempo requerido en realizar las pruebas funcionales de los requerimientos desarrollados, adicionalmente el tiempo que toma la revisión de pares en la implementación de requerimientos.
 
 #### Costo de No-Conformidad
 
-* Costo de fallas internas: Corresponde al costo de corrección de fallas antes de liberar la versión
+* Costo de fallas internas: Corresponde al costo de corrección de fallas antes de liberar la versión. El costo se determinará tomando el tiempo adicional no contemplado en la planeación requerido para solucionar los errores encontrados en la revisión final de los requerimientos durante la integración del entregable final. También se tendrán en cuenta los tempos requeridos para solucionar los problemas de calidad reportados por la herramienta de Sonar.
 
-* Costo de fallas externas: Corresponde al costo de corrección de errores después de haber liberado la versión
+* Costo de fallas externas: Corresponde al costo de corrección de errores después de haber liberado la versión. Se medirá tomando el tiempo adicional requerido para corregir los errores encontrados por el usuario final
 
 ## Presentación entrega final de ciclo
-
 
 ## Conclusiones Ciclo4
 
