@@ -10,6 +10,7 @@ Disminución de deuda técnica=(1-Deuda técnica actual/Deuda técnica al final 
 Al finalizar el ciclo 4, se espera aumentar el cubrimiento de pruebas de la aplicación en un 5%, para que de esta forma la integración continua se facilite en la aplicación.
 
 > Por qué Aumentar el cubrimiento mejora la integración continua? Por qué el 5% Cuántas pruebas? cuánto código nuevo? 
+
 ### Métrica 2: 
 Diferencia en cubrimiento de pruebas=(1-Cubrimiento de pruebas actual/Cubrimiento de pruebas al final del ciclo)*100
 
