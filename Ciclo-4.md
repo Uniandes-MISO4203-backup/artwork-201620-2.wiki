@@ -3,16 +3,16 @@
 Al finalizar el ciclo 4, se espera que la aplicación presente en general una alta calidad de código.
 
 ### Métrica 1: 
-Calificación SQALE. Valor objetivo: A.
-Deuda técnica. Valor objetivo menor a 3 días.
-Ratio de deuda técnica. Valor objetivo menor a 0.5%.
-Cubrimiento de pruebas. Valor objetivo superior al 70%.
+Calificación SQALE. Valor objetivo: A.<br>
+Deuda técnica. Valor objetivo menor a 3 días.<br>
+Ratio de deuda técnica. Valor objetivo menor a 0.5%.<br>
+Cubrimiento de pruebas. Valor objetivo superior al 70%.<br>
 
 ### Objetivo 2: 
 Al finalizar el ciclo 4, se espera que haya mejorado la planeación de las tareas relacionadas con el desarrollo del proyecto.
 
 ### Métrica 2: 
-Diferencia porcentual entre el tiempo estimado en planeaciones vs el tiempo real tomado.
+Diferencia porcentual entre el tiempo estimado en planeaciones vs el tiempo real tomado. Valor esperado menor al 10%.
 
 ### Objetivo 3: 
 Al finalizar el ciclo 4, se espera que la aplicación reciba en promedio una apreciación favorable por usuarios sobre su usabilidad.
@@ -73,7 +73,7 @@ Si los integrantes del equipo no realizan la construcción de los requerimientos
 
 #### Costo de No-Conformidad
 
-* Costo de fallas internas: Corresponde al costo de corrección de fallas antes de liberar la versión. El costo se determinará tomando el tiempo adicional no contemplado en la planeación requerido para solucionar los errores encontrados en la revisión final de los requerimientos durante la integración del entregable final. También se tendrán en cuenta los tempos requeridos para solucionar los problemas de calidad reportados por la herramienta de Sonar.
+* Costo de fallas internas: Corresponde al costo de corrección de fallas antes de liberar la versión. El costo se determinará tomando el tiempo adicional no contemplado en la planeación requerido para solucionar los errores encontrados en la revisión final de los requerimientos durante la integración del entregable final. También se tendrán en cuenta los tiempos requeridos para solucionar los problemas de calidad reportados por la herramienta de Sonar.
 
 * Costo de fallas externas: Corresponde al costo de corrección de errores después de haber liberado la versión. Se medirá tomando el tiempo adicional requerido para corregir los errores encontrados por el usuario final
 
