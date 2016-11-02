@@ -1,6 +1,4 @@
-# Revisión Ciclo 4
-
-## Check List
+## Check Lists
 
 ### Persistencia
 
@@ -8,9 +6,19 @@
 |------|------|------|
 | | | |
 
-
 ### Lógica
+
+|ID| Caso | X |
+|------|------|------|
+| | | |
 
 ### Servicios
 
+|ID| Caso | X |
+|------|------|------|
+| | | |
+
 ### Font-End
+|ID| Caso | X |
+|------|------|------|
+| | | |
