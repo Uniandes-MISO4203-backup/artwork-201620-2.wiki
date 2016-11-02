@@ -4,6 +4,11 @@
 
 ### Persistencia
 
+|ID| Caso | X |
+|------|------|------|
+| | | |
+
+
 ### Lógica
 
 ### Servicios
