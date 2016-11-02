@@ -4,12 +4,15 @@ Al finalizar el ciclo 4, se espera que la aplicación presente en general una al
 
 ### Métrica 1: 
 Calificación SQALE. Valor objetivo: A.
+Deuda técnica. Valor objetivo menor a 3 días.
+Ratio de deuda técnica. Valor objetivo menor a 0.5%.
+Cubrimiento de pruebas. Valor objetivo superior al 70%.
 
 ### Objetivo 2: 
-Al finalizar el ciclo 4, se espera haber realizado pruebas que garanticen el funcionamiento de la aplicación sin errores en sus funcionalidades.
+Al finalizar el ciclo 4, se espera que haya mejorado la planeación de las tareas relacionadas con el desarrollo del proyecto.
 
 ### Métrica 2: 
-Porcentaje de cubrimiento de pruebas exitosas. Valor objetivo mayor a 75%.
+Diferencia porcentual entre el tiempo estimado en planeaciones vs el tiempo real tomado.
 
 ### Objetivo 3: 
 Al finalizar el ciclo 4, se espera que la aplicación reciba en promedio una apreciación favorable por usuarios sobre su usabilidad.
