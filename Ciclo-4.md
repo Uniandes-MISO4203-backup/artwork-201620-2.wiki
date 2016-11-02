@@ -1,27 +1,21 @@
 ## Objetivos y Métricas
 ### Objetivo 1: 
-Al finalizar el ciclo 4, se espera disminuir la deuda técnica de la aplicación en un 10% para que la aplicación resulte sostenible.
-> Qué significa sostenible? Por qué el 10%
+Al finalizar el ciclo 4, se espera que la aplicación presente en general una alta calidad de código.
 
 ### Métrica 1: 
-Disminución de deuda técnica=(1-Deuda técnica actual/Deuda técnica al final del ciclo)*100
+Calificación SQALE. Valor objetivo: A.
 
 ### Objetivo 2: 
-Al finalizar el ciclo 4, se espera aumentar el cubrimiento de pruebas de la aplicación en un 5%, para que de esta forma la integración continua se facilite en la aplicación.
-
-> Por qué Aumentar el cubrimiento mejora la integración continua? Por qué el 5% Cuántas pruebas? cuánto código nuevo? 
+Al finalizar el ciclo 4, se espera haber realizado pruebas que garanticen el funcionamiento de la aplicación sin errores en sus funcionalidades.
 
 ### Métrica 2: 
-Diferencia en cubrimiento de pruebas=(1-Cubrimiento de pruebas actual/Cubrimiento de pruebas al final del ciclo)*100
+Porcentaje de cubrimiento de pruebas exitosas. Valor objetivo mayor a 75%.
 
 ### Objetivo 3: 
-Al finalizar el ciclo 4, se espera que la aplicación reciba en promedio una apreciación favorable por usuarios sobre su estética.
-
-> usabilidad y no estética
+Al finalizar el ciclo 4, se espera que la aplicación reciba en promedio una apreciación favorable por usuarios sobre su usabilidad.
 
 ### Métrica 3:
-Promedio de aprobación de la apariencia de la aplicación en una encuesta simple de 1 a 5 
-> Promedio superior a 4.5 ?
+Promedio de aprobación de la usabilidad de la aplicación en una encuesta simple de 1 a 5. Valor objetivo mayor a 4.
 
 ## Identificación de Riesgos y Estrategias de Mitigación
 
