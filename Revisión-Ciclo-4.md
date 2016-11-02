@@ -33,3 +33,4 @@
 | FE1 | En el archivo index.html se deben incluir las referencias a todos los módulos de Angular (JavaScript) |
 | FE2 | En el archivo app.js se deben incluir todos los módulos de Angular | |
 | FE3 | Cada módulo Angular debe estar contenido dentro de un folder de la carpeta modules | |
+| FE4 | En la definición de los estados en los módulos de Angular, debe usarse TemplateUrl en las vistas en las rutas | |
