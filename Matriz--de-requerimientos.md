@@ -35,7 +35,7 @@
 |R032: Crear datos iniciales de prueba (mockaro) |Implementado|Juan Beltran|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
 |R033: Artista, registrar obras |En desarrollo|Adriana Marcela Osorio F.||Ciclo 4|--/11/2016|
 |R034: Ver detalle de obra |Sin implementar|Carlos Felipe Agudelo||Ciclo 4|--/11/2016|
-|R035: Carrito de compras, agregar obras |Sin implementar|Juan Beltran||Ciclo 4|--/11/2016|
-|R036: Comprar obras de arte |Sin implementar|||Ciclo 4|--/11/2016|
+|R035: Carrito de compras, agregar obras |Implementado|Juan Beltran||Ciclo 4|--/11/2016|
+|R036: Comprar obras de arte |Sin implementar|Sin implementar|Juan Beltran|Ciclo 4|--/11/2016|
 |R037: Editar Trayectoria del Artista |Sin implementar|||Ciclo 4|--/11/2016|
 |R038: Ver nuevas adquisiciones |Sin implementar|Luis Florez||Ciclo 4|--/11/2016|
