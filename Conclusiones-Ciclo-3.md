@@ -3,25 +3,19 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 2. Análisis resultados de la encuestas (individual)
 ## 3. Métricas de producto
-
-### Total lineas de codigo
-* Front:
-* Front pruebas:
-* Servicios:
-* Servicios pruebas:
-* Back:
-* Back pruebas:
-
-### Porcentaje de requerimientos implementados:
-
-### Cubrimiento de pruebas:
-
-### Costos de calidad
+![](http://i.imgur.com/9Fe85fx.png)
+### Porcentaje de requerimientos desarrollados: 53.84%
    
 ## 4. Métricas de proceso
+### Reporte de planeación de tareas y tiempo real
+![](http://i.imgur.com/wcCrn0I.png)
+### Tiempo estimado vs tiempo real
+![](http://i.imgur.com/s7yxS5V.png)
 ### Valor ganado
-
-### Productividad del Equipo
+![](http://i.imgur.com/IhGGDsU.png)
+### Productividad del equipo
+* 2514 Lineas de código por ciclo
+* 15% de diferencia entre el tiempo estimado y el tiempo real (Se tomó 15% más de lo planeado)
 
 ## 5. Reflexión estrella de mar
 ### 5.1 Reflexión estrella de Carlos Felipe Agudelo
