@@ -59,10 +59,8 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 
 
-## 6. Plan de mejora
+## 6. Lecciones aprendidas y aspectos de mejora
 
-*  Revisar más frecuentemente moodel, actualizar continuamente las actividades y medir su progreso, hacer ajustes si se considera necesario.
-* Antes de hacer modificaciones y proponer requerimientos considerar como esto afecta a los demás requerimientos, comentar con los demás integrantes del grupo.
-* Revisar continuamente sonar y sus metricas despues de cada commit.
+## 7. Presentación
 
 
