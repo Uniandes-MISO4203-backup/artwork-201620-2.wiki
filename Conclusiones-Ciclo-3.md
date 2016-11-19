@@ -12,7 +12,11 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 * Back:
 * Back pruebas:
 
-### Porcentaje de requerimientos desarrollados: 53.84%
+### Porcentaje de requerimientos implementados:
+
+### Cubrimiento de pruebas:
+
+### Costos de calidad
    
 ## 4. Métricas de proceso
 ### Reporte de planeación de tareas y tiempo real
