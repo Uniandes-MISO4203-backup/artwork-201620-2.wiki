@@ -32,11 +32,11 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 **Empezar a hacer:** <br>
 
 ### 5.2 Reflexión estrella de Luis Florez
-**Mas de:** <br>
+**Mas de:** Pruebas de usabilidad<br>
 **Menos de:** <br>
-**Dejar de hacer:** <br>
-**Seguir Haciendo:** <br>
-**Empezar a hacer:** <br>
+**Dejar de hacer:** Adición de librerias que generen conflictos, especialmente en el front.<br>
+**Seguir Haciendo:** Pruebas unitarias, reuniones pequeñas de seguimiento.<br>
+**Empezar a hacer:** Verificar la consistencia de los estilos de la interfaz grafica<br>
 
 ### 5.3 Reflexión estrella de Adriana Marcela Osorio
 **Mas de:** <br>
@@ -59,7 +59,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 
 
-## 6. Lecciones aprendidas y aspectos de mejora
+## 6. Lecciones aprendidas y aspectos de mejora generales del equipo, de los individuos y del curso
 
 ## 7. Presentación
 
