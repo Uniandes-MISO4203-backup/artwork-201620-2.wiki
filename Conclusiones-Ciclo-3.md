@@ -3,7 +3,15 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 2. Análisis resultados de la encuestas (individual)
 ## 3. Métricas de producto
-![](http://i.imgur.com/9Fe85fx.png)
+
+### Total lineas de codigo
+* Front:
+* Front pruebas:
+* Servicios:
+* Servicios pruebas:
+* Back:
+* Back pruebas:
+
 ### Porcentaje de requerimientos desarrollados: 53.84%
    
 ## 4. Métricas de proceso
