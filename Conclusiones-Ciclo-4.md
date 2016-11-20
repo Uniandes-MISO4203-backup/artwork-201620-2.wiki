@@ -5,16 +5,12 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ## 3. Métricas de producto
 
 ### Total lineas de codigo
-* Front:
-* Front pruebas:
-* Servicios:
-* Servicios pruebas:
-* Back:
-* Back pruebas:
+![](https://github.com/jcbeltranb/img/blob/master/code_lines.PNG)
 
 ### Porcentaje de requerimientos implementados:
 
 ### Cubrimiento de pruebas:
+![](https://github.com/jcbeltranb/img/blob/master/coverage_4.PNG)
 
 ### Costos de calidad
    
