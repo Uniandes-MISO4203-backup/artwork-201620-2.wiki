@@ -50,7 +50,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 **Menos de:** Registro inexacto del tiempo de las tareas.<br>
 **Dejar de hacer:** Subir implementación de requerimientos sin antes probarlos.<br>
 **Seguir Haciendo:** Mejorar la calidad del código con pruebas unitarias y correcciones de sonar.<br>
-**Empezar a hacer:** Tener en cuenta en la implementación la adaptación del interfaz de usuario a dispositivos móviles (responsive).<br>
+**Empezar a hacer:** Tener en cuenta en la implementación la adaptación de la interfaz de usuario a dispositivos móviles (responsive).<br>
 
 ### 5.5 Reflexión estrella de Mar Grupal
 **Cambios en la interfaz de usuario:** Se incluye un nuevo estilo v<br>
