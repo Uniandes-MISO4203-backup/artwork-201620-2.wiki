@@ -10,8 +10,6 @@
 | PE4 | Por cada entidad debe existir, una interface, una clase EJB que implementa la primera interface, una clase de persistencia y la clase Entidad | |
 | PE5 | Todas las clases de persistencia deben extender de la clase base CrudPersistence<T> donde T es la clase entidad | |
 | PE6 | Todas las interfaces de los EJB deben estar contenidas en el package xxxx.api, los EJB en xxxx.ejbs, las entidades en xxxx.entities y persistencia en xxxx.persistence | |
-| PE7 | | |
-| PE8 | | |
 
 ### Lógica
 
