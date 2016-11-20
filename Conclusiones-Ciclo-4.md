@@ -46,11 +46,11 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 **Empezar a hacer:** <br>
 
 ### 5.4 Reflexión estrella de Juan Camilo Beltran
-**Mas de:** <br>
-**Menos de:** <br>
-**Dejar de hacer:** <br>
-**Seguir Haciendo:** <br>
-**Empezar a hacer:** <br>
+**Mas de:** Técnicas para mejorar la usabilidad y experiencia de usuario.<br>
+**Menos de:** Registro inexacto del tiempo de las tareas.<br>
+**Dejar de hacer:** Subir implementación de requerimientos sin antes probarlos.<br>
+**Seguir Haciendo:** Mejorar la calidad del código con pruebas unitarias y correcciones de sonar.<br>
+**Empezar a hacer:** Tener en cuenta en la implementación la adaptación del interfaz de usuario a dispositivos móviles (responsive).<br>
 
 ### 5.5 Reflexión estrella de Mar Grupal
 **Cambios en la interfaz de usuario:** Se incluye un nuevo estilo v<br>
