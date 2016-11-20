@@ -4,10 +4,19 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ## 2. Análisis resultados de la encuestas (individual)
 ## 3. Métricas de producto
 
-### Total lineas de codigo
-![](https://github.com/jcbeltranb/img/blob/master/code_lines2.PNG)
+### Total líneas de codigo
+![](https://github.com/jcbeltranb/img/blob/master/coverage_4.PNG)
 
 ### Porcentaje de requerimientos implementados:
+
+|Req |Estado | Dueño | % |
+|---|---|---|---|
+|R033: Artista, registrar obras |Implementado|Adriana Marcela Osorio F.|100%|
+|R034: Ver detalle de obra |Implementado|Carlos Felipe Agudelo|100%|
+|R035: Carrito de compras, agregar obras |Implementado|Juan Beltran|100%|
+|R036: Comprar obras de arte |Implementado|Juan Beltran|100%|
+|R037: Editar Trayectoria del Artista |Sin implementar||0%|
+|R038: Ver nuevas adquisiciones |Implementado|Luis Florez|100%|
 
 ### Cubrimiento de pruebas:
 ![](https://github.com/jcbeltranb/img/blob/master/coverage_4.PNG)
