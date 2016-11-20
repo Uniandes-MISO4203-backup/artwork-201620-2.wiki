@@ -5,7 +5,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ## 3. Métricas de producto
 
 ### Total líneas de codigo
-![](https://github.com/jcbeltranb/img/blob/master/coverage_4.PNG)
+![](https://github.com/jcbeltranb/img/blob/master/code_lines2.PNG)
 
 ### Porcentaje de requerimientos implementados:
 
