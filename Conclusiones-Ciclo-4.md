@@ -5,7 +5,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ### 2.1 Análisis de resultado de encuesta de Adriana Osorio
 |Pregunta|Prom Nota| Analisis| 
 |---|---|---|
-|El compañero prepara el trabajo antes de clase o de la reunión|5|Mi comentario|
+|El compañero prepara el trabajo antes de clase o de la reunión|5|El compañero prepara el trabajo antes de clase o de la reunión|
 |El compañero cumple las reglas de funcionamiento del grupo|5|Mi comentario|
 |El compañero muestra una actitud positiva en el trabajo|5|Mi comentario|
 |El compañero respeta y es flexible ante las ideas de los demás|5|Mi comentario|
