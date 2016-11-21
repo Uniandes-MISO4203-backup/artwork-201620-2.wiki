@@ -22,8 +22,8 @@
 
 
 ## R036: Comprar obras de arte
-**Responsable:**  <br>
-**Descripción:** <br>
+**Responsable:** Juan Beltran<br>
+**Descripción:** El actor podrá comprar las obras de arte que tiene registradas en el carrito de compras. <br>
 **[Ver Caso de Uso](R036 Comprar obras de arte)**
 
 
