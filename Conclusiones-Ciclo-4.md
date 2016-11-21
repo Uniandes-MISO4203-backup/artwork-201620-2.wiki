@@ -58,11 +58,11 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 **Empezar a hacer:** Verificar la consistencia de los estilos de la interfaz grafica.<br>
 
 ### 5.3 Reflexión estrella de Adriana Marcela Osorio
-**Mas de:** <br>
-**Menos de:** <br>
-**Dejar de hacer:** <br>
-**Seguir Haciendo:** <br>
-**Empezar a hacer:** <br>
+**Mas de:** Asignación equilibrada de requerimientos entre los integrantes del equipo.<br>
+**Menos de:** Incluir nuevas librerías sin validar la afectación global que pueda generar en la app.<br>
+**Dejar de hacer:** Agregar o modificar funcionalidades sin validar/corregir la paginación de las tablas.<br>
+**Seguir Haciendo:** Verificar la afectación en sonar cada vez que se incluye un nuevo requerimiento, e implementar inmediatamente las correcciones necesarias<br>
+**Empezar a hacer:** Pruebas de frontend con Selenium<br>
 
 ### 5.4 Reflexión estrella de Juan Camilo Beltran
 **Mas de:** Técnicas para mejorar la usabilidad y experiencia de usuario.<br>
