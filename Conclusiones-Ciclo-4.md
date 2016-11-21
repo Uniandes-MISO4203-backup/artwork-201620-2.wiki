@@ -2,7 +2,8 @@
 Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y autovalorarse.
 
 ## 2. Análisis resultados de la encuestas (individual)
-### 2.1 Análisis de resultado de encuesta de Adriana Osorio
+### [Ver Análisis de resultado de Adriana Marcela Osorio](Análisis encuestas de Adriana Marcela Osorio)
+
 |N° de Pregunta|Prom Nota| Analisis| 
 |----|---|---|
 |1. Reuniones|5|Asistí a las reuniones del equipo y participé activamente en cada una de ellas|
