@@ -6,6 +6,9 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 |Pregunta|Prom Nota| Analisis| 
 |---|---|---|
 |El compañero prepara el trabajo antes de clase o de la reunión|5|Mi comentario|
+|El compañero prepara el trabajo antes de clase o de la reunión|5|Mi comentario|
+|El compañero prepara el trabajo antes de clase o de la reunión|5|Mi comentario|
+|El compañero prepara el trabajo antes de clase o de la reunión|5|Mi comentario|
 
 ## 3. Métricas de producto
 
