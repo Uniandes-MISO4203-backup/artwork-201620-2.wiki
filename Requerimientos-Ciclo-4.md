@@ -27,11 +27,6 @@
 **[Ver Caso de Uso](R036 Comprar obras de arte)**
 
 
-## R037: Editar Trayectoria del Artista
-**Responsable:**  <br>
-**Descripción:** <br>
-**[Ver Caso de Uso](R037 Editar Trayectoria del Artista)**
-
 ## R038: Ver nuevas adquisiciones
 **Responsable:** Luis Florez<br>
 **Descripción:** Cualquier usuario puede ver las nuevas adquisiciones(obras) que hay.<br>
