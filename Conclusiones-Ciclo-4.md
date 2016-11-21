@@ -3,7 +3,9 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 2. Análisis resultados de la encuestas (individual)
 ### 2.1 Análisis de resultado de encuesta de Adriana Osorio
-
+|Pregunta|Prom Nota| Analisis| 
+|---|---|---|
+|El compañero prepara el trabajo antes de clase o de la reunión|5|Mi comentario|
 
 ## 3. Métricas de producto
 
