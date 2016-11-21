@@ -60,7 +60,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ### 5.3 Reflexión estrella de Adriana Marcela Osorio
 **Mas de:** Asignación equilibrada de requerimientos entre los integrantes del equipo.<br>
 **Menos de:** Incluir nuevas librerías sin validar la afectación global que pueda generar en la app.<br>
-**Dejar de hacer:** Agregar o modificar funcionalidades sin validar/corregir la paginación de las tablas.<br>
+**Dejar de hacer:** Agregar o modificar funcionalidades sin corregir la paginación de las tablas.<br>
 **Seguir Haciendo:** Verificar la afectación en sonar cada vez que se incluye un nuevo requerimiento, e implementar inmediatamente las correcciones necesarias<br>
 **Empezar a hacer:** Pruebas de frontend con Selenium<br>
 
