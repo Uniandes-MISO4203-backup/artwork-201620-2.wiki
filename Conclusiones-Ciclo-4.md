@@ -4,7 +4,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ## 2. Análisis resultados de la encuestas (individual)
 ### 2.1 Análisis de resultado de encuesta de Adriana Osorio
 |Pregunta|Prom Nota| Analisis| 
-|---|---|---|
+|---|--|--|
 |1. El compañero prepara el trabajo antes de clase o de la reunión|5|Asistí a las reuniones del equipo y participé activamente en cada una de ellas|
 |2. El compañero cumple las reglas de funcionamiento del grupo|5|He cumplido con mi rol dentro del equipo, y estoy de acuerdo con las decisiones tomadas como equipo, en pro de cumplir de la mejor forma con las entregas al cliente|
 |3. El compañero muestra una actitud positiva en el trabajo|5|Me siento contenta de haber formado parte del equipo|
