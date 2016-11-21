@@ -2,6 +2,9 @@
 Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y autovalorarse.
 
 ## 2. Análisis resultados de la encuestas (individual)
+### 2.1 Análisis de resultado de encuesta de Adriana Osorio
+
+
 ## 3. Métricas de producto
 
 ### Total líneas de codigo
