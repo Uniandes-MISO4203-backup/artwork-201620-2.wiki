@@ -5,14 +5,14 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ### 2.1 Análisis de resultado de encuesta de Adriana Osorio
 |Pregunta|Prom Nota| Analisis| 
 |---|---|---|
-|El compañero prepara el trabajo antes de clase o de la reunión|5|El compañero prepara el trabajo antes de clase o de la reunión|
-|El compañero cumple las reglas de funcionamiento del grupo|5|Mi comentario|
-|El compañero muestra una actitud positiva en el trabajo|5|Mi comentario|
-|El compañero respeta y es flexible ante las ideas de los demás|5|Mi comentario|
-|El compañero contribuye con excelentes aportes y sugerencias|5|Mi comentario|
-|El compañero desarrolla artefactos software de buena calidad|5|Mi comentario|
-|El compañero cumple con las tareas asignadas|5|Mi comentario|
-|El compañero desempeñó su rol de manera adecuada|5|Mi comentario|
+|1. El compañero prepara el trabajo antes de clase o de la reunión|5|El compañero prepara el trabajo antes de clase o de la reunión|
+|2. El compañero cumple las reglas de funcionamiento del grupo|5|Mi comentario|
+|3. El compañero muestra una actitud positiva en el trabajo|5|Mi comentario|
+|4. El compañero respeta y es flexible ante las ideas de los demás|5|Mi comentario|
+|5. El compañero contribuye con excelentes aportes y sugerencias|5|Mi comentario|
+|6. El compañero desarrolla artefactos software de buena calidad|5|Mi comentario|
+|7. El compañero cumple con las tareas asignadas|5|Mi comentario|
+|8. El compañero desempeñó su rol de manera adecuada|5|Mi comentario|
 |Total|5|Mi comentario|
 
 ## 3. Métricas de producto
