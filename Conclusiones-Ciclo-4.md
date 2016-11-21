@@ -15,7 +15,6 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 |R034: Ver detalle de obra |Implementado|Carlos Felipe Agudelo|100%|
 |R035: Carrito de compras, agregar obras |Implementado|Juan Beltran|100%|
 |R036: Comprar obras de arte |Implementado|Juan Beltran|100%|
-|R037: Editar Trayectoria del Artista |Sin implementar||0%|
 |R038: Ver nuevas adquisiciones |Implementado|Luis Florez|100%|
 
 ### Cubrimiento de pruebas:
