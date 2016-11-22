@@ -33,6 +33,7 @@
 * [R031 Administrar perfil del usuario](R031 Administrar perfil del usuario)
 * [R032 Crear Datos Iniciales](R032 Crear datos iniciales de prueba)
 * [R033 Artista, registrar obras](R033 Artista, registrar obras)
+* [R034 Ver detalle de obra](R034 Ver detalle de obra)
 * [R035 Carrito de compras, agregar obras](R035 Carrito de compras, agregar obras)
 * [R036 Comprar obras de arte](R036 Comprar obras de arte)
 * [R037 Editar Trayectoria del Artista](R037 Editar Trayectoria del Artista)
