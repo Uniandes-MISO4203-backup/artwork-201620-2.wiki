@@ -33,9 +33,8 @@
 |R030: Lista de deseos|Implementado|Carlos Felipe Agudelo|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
 |R031: Administrar perfil del usuario|Implementado|Adriana Marcela Osorio F.|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
 |R032: Crear datos iniciales de prueba (mockaro) |Implementado|Juan Beltran|Adriana Marcela Osorio F|Ciclo 3|08/10/2016|
-|R033: Artista, registrar obras |En desarrollo|Adriana Marcela Osorio F.||Ciclo 4|--/11/2016|
-|R034: Ver detalle de obra |Implementado|Carlos Felipe Agudelo||Ciclo 4|21/11/2016|
+|R033: Artista, registrar obras |Implementado|Adriana Marcela Osorio F.||Ciclo 4|19/11/2016|
+|R034: Ver detalle de obra |Implementado|Carlos Felipe Agudelo||Ciclo 4|19/11/2016|
 |R035: Carrito de compras, agregar obras |Implementado|Juan Beltran||Ciclo 4|6/11/2016|
 |R036: Comprar obras de arte |Implementado|Juan Beltran||Ciclo 4|20/11/2016|
-|R037: Editar Trayectoria del Artista |Sin implementar|||Ciclo 4|--/11/2016|
-|R038: Ver nuevas adquisiciones |Sin implementar|Luis Florez||Ciclo 4|--/11/2016|
+|R038: Ver nuevas adquisiciones |Implementado|Luis Florez||Ciclo 4|19/11/2016|
