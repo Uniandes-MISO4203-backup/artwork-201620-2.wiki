@@ -8,4 +8,5 @@
 |Precondición: | El usuario debe haber realizado LogIn en la aplicación |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. El usuario da click a la imagen de una obra de arte. |
+|                        | 3. El usuario puede explorar los detalles de la obra de arte. |
 |Caminos de excepción: | Ninguno |
