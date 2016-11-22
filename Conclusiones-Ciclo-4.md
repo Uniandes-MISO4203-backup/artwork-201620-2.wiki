@@ -44,8 +44,11 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 4. Métricas de proceso
 ### 4.1 Valor ganado
+### Estimado vs real
 ![](http://i.imgur.com/nTEj9ht.png)
+### Estimado vs real (gráfico)
 ![](http://i.imgur.com/oHvag0H.png)
+### Valor ganado acumulado
 ![](http://i.imgur.com/IhGGDsU.png)
 
 ### 4.2 Productividad del Equipo
