@@ -8,10 +8,10 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 3. Métricas de producto
 
-### Total líneas de codigo
+### 3.1 Total líneas de codigo
 ![](https://github.com/jcbeltranb/img/blob/master/code_lines2.PNG)
 
-### Porcentaje de requerimientos implementados:
+### 3.2 Porcentaje de requerimientos implementados:
 
 |Req |Estado | Dueño | % |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 |R036: Comprar obras de arte |Implementado|Juan Beltran|100%|
 |R038: Ver nuevas adquisiciones |Implementado|Luis Florez|100%|
 
-### Cubrimiento de pruebas:
+### 3.3 Cubrimiento de pruebas:
 ![](https://github.com/jcbeltranb/img/blob/master/coverage_4.PNG)
 
 ### Costos de calidad
