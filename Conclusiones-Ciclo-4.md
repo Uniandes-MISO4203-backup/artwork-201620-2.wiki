@@ -47,11 +47,11 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 5. Reflexión estrella de mar
 ### 5.1 Reflexión estrella de Carlos Felipe Agudelo
-**Mas de:** <br>
-**Menos de:** <br>
-**Dejar de hacer:** <br>
-**Seguir Haciendo:** <br>
-**Empezar a hacer:** <br>
+**Mas de:** Seguimiento de las tareas en TeamWork. <br>
+**Menos de:** Poco animo en las reuniones. <br>
+**Dejar de hacer:** Software con pocas pruebas. <br>
+**Seguir Haciendo:** Trabajo a tiempo. <br>
+**Empezar a hacer:** Revisión por roles del funcionamiento de la aplicación. <br>
 
 ### 5.2 Reflexión estrella de Luis Florez
 **Mas de:** Pruebas de usabilidad.<br>
