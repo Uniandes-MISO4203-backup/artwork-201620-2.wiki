@@ -97,5 +97,5 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 * La calidad del software siempre acarrea costos dentro de un proyecto, ya sean costos generados por desarrollar un producto de alta calidad o los costos generados por corregir defectos de un producto de mala calidad. 
 
 ## 7. Presentación
-[Ver presentación](https://drive.google.com/open?id=1n0D5O92Z0ZueSirKtYm620mvzKLb_Mnu6_ZsQFtMFX4)
-[Ver video](https://www.youtube.com/watch?v=dwk19OPBrWY&feature=youtu.be)
+[Ver presentación](https://drive.google.com/open?id=1n0D5O92Z0ZueSirKtYm620mvzKLb_Mnu6_ZsQFtMFX4)<br>
+[Ver video](https://youtu.be/dwk19OPBrWY) <br>
