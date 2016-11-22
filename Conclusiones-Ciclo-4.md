@@ -98,3 +98,4 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 7. Presentación
 [Ver presentación](https://drive.google.com/open?id=1n0D5O92Z0ZueSirKtYm620mvzKLb_Mnu6_ZsQFtMFX4)
+[Ver video](https://www.youtube.com/watch?v=dwk19OPBrWY&feature=youtu.be)
