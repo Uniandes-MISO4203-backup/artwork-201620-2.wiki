@@ -52,6 +52,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ![](http://i.imgur.com/IhGGDsU.png)
 
 ### 4.2 Productividad del Equipo
+5 requerimientos por ciclo.
 
 ## 5. Reflexión estrella de mar
 ### 5.1 Reflexión estrella de Carlos Felipe Agudelo
