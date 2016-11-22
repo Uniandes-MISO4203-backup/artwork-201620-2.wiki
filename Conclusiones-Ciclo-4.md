@@ -3,6 +3,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 2. Análisis resultados de la encuestas (individual)
 ### [Ver Análisis de resultado de Adriana Marcela Osorio](Análisis encuestas de Adriana Marcela Osorio)
+### [Ver Análisis de resultado de Carlos Felipe Agudelo](Ver Análisis de resultado de Carlos Felipe Agudelo)
 ### [Ver Análisis de resultado de Juan Beltran](Análisis encuestas de Juan Beltran)
 
 ## 3. Métricas de producto
