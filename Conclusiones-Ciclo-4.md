@@ -24,9 +24,9 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ### 3.3 Cubrimiento de pruebas:
 ![](https://github.com/jcbeltranb/img/blob/master/coverage_4.PNG)
 
-### Costos de calidad
+### 3.4  Costos de calidad
 
-#### Costo de Conformidad
+#### 3.4.1 Costo de Conformidad
 
 * Costo de prevención: Corresponde al costo incurrido en promover la calidad del proyecto. Se midió determinando el tiempo requerido para completar las actividades relacionadas con la construcción de las pruebas de unidad y de servicios, adicionalmente el tiempo incurrido en diseño relacionado con manejo de estándares o definición de decisiones de arquitectura se incluyeron acá. 
 **Tiempo Total en Horas: 11.5**
@@ -34,7 +34,7 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 * Costo de detección: Corresponde al costo del proceso de pruebas de la aplicación. Este costo se determinó por el tiempo requerido en realizar las pruebas funcionales de los requerimientos desarrollados, adicionalmente el tiempo que toma la revisión de pares en la implementación de requerimientos.
 **Tiempo Total en Horas: 6**
 
-#### Costo de No-Conformidad
+#### 3.4.2 Costo de No-Conformidad
 * Costo de fallas internas: Corresponde al costo de corrección de fallas antes de liberar la versión. El costo se determinará tomando el tiempo adicional no contemplado en la planeación requerido para solucionar los errores encontrados en la revisión final de los requerimientos durante la integración del entregable final. También se tendrán en cuenta los tiempos requeridos para solucionar los problemas de calidad reportados por la herramienta de Sonar.
 **Tiempo Total en Horas: 7**
 
@@ -42,9 +42,9 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 **Tiempo Total en Horas: 32**
 
 ## 4. Métricas de proceso
-### Valor ganado
+### 4.1 Valor ganado
 
-### Productividad del Equipo
+### 4.2 Productividad del Equipo
 
 ## 5. Reflexión estrella de mar
 ### 5.1 Reflexión estrella de Carlos Felipe Agudelo
@@ -79,18 +79,15 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ![Estrella de mar individual](http://i.imgur.com/07AGZJg.png)
 
-
-
-
 ## 6. Lecciones aprendidas y aspectos de mejora generales del equipo, de los individuos y del curso
 
-### Del equipo
+### 6.1 Del equipo
 * La asignación de tareas es mucho más efectiva si los integrantes participan de forma voluntaria y aportando sus comentarios.
 * La variedad de conocimiento entre los integrantes de un grupo debe tenerse en cuenta en la asignación de tareas, para que se aproveche al máximo el potencial del equipo.
 * La comunicación continua dentro de un grupo es muy importante, no solo para coordinar sino también para generar un sentido de unidad.
 * Se deben definir roles específicos dentro del equipo, para que se tengan claras las responsabilidades de cada integrante.
 
-### Del curso
+### 6.2 Del curso
 
 * La planeación de un proyecto, para ser efectiva, debe considerar todas las actividades (entregables, reuniones, etc.) no solo el desarrollo.
 * La estimación del esfuerzo para terminar un ciclo es importante para una buena ejecución.
