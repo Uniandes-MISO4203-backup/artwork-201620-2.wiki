@@ -75,8 +75,8 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 **Empezar a hacer:** Tener en cuenta en la implementación la adaptación de la interfaz de usuario a dispositivos móviles (responsive).<br>
 
 ### 5.5 Reflexión estrella de Mar Grupal
-**Cambios en la interfaz de usuario:** Se incluye un nuevo estilo v<br>
 
+![Estrella de mar individual](http://i.imgur.com/07AGZJg.png)
 
 
 
