@@ -100,4 +100,4 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ## 7. Presentación
 [Ver presentación](https://drive.google.com/open?id=1n0D5O92Z0ZueSirKtYm620mvzKLb_Mnu6_ZsQFtMFX4)<br>
 [Ver video](https://youtu.be/dwk19OPBrWY) <br>
-[Ver aplicación](172.24.101.81:9000/artwork-api)
+[Ver aplicación](http://172.24.101.81:9000/artwork-api)
