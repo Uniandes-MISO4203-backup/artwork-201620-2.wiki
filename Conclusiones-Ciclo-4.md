@@ -85,22 +85,18 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ## 6. Lecciones aprendidas y aspectos de mejora generales del equipo, de los individuos y del curso
 
 ### Del equipo
-La asignación de tareas es mucho más efectiva si los integrantes participan de forma voluntaria y aportando sus comentarios.
-La variedad de conocimiento entre los integrantes de un grupo debe tenerse en cuenta en la asignación de tareas, para que se aproveche al máximo el potencial del equipo.
-La comunicación continua dentro de un grupo es muy importante, no solo para coordinar sino también para generar un sentido de unidad.
-Se deben definir roles específicos dentro del equipo, para que se tengan claras las responsabilidades de cada integrante.
+* La asignación de tareas es mucho más efectiva si los integrantes participan de forma voluntaria y aportando sus comentarios.
+* La variedad de conocimiento entre los integrantes de un grupo debe tenerse en cuenta en la asignación de tareas, para que se aproveche al máximo el potencial del equipo.
+* La comunicación continua dentro de un grupo es muy importante, no solo para coordinar sino también para generar un sentido de unidad.
+* Se deben definir roles específicos dentro del equipo, para que se tengan claras las responsabilidades de cada integrante.
 
 ### Del curso
 
-La planeación de un proyecto, para ser efectiva, debe considerar todas las actividades (entregables, reuniones, etc.) no solo el desarrollo.
-La estimación del esfuerzo para terminar un ciclo es importante para una buena ejecución.
-Ciclos pequeños y milestones ayudan mucho a guiar el desarrollo.
-Hay herramientas que ayudan bastante a organizar el desarrollo como Git, GitHub y Teamwork.
-Los postmortems permiten mejorar el proceso de desarrollo y el producto.
-La calidad del software siempre acarrea costos dentro de un proyecto, ya sean costos generados por desarrollar un producto de alta calidad o los costos generados por corregir defectos de un producto de mala calidad. 
-
-
+* La planeación de un proyecto, para ser efectiva, debe considerar todas las actividades (entregables, reuniones, etc.) no solo el desarrollo.
+* La estimación del esfuerzo para terminar un ciclo es importante para una buena ejecución.
+* Ciclos pequeños y milestones ayudan mucho a guiar el desarrollo.
+* Hay herramientas que ayudan bastante a organizar el desarrollo como Git, GitHub y Teamwork.
+* Los postmortems permiten mejorar el proceso de desarrollo y el producto.
+* La calidad del software siempre acarrea costos dentro de un proyecto, ya sean costos generados por desarrollar un producto de alta calidad o los costos generados por corregir defectos de un producto de mala calidad. 
 
 ## 7. Presentación
-
-
