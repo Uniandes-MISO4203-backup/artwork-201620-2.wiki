@@ -5,7 +5,7 @@ Al finalizar el ciclo 4, se espera que la aplicación presente en general una al
 ### Métrica 1: 
 Calificación SQALE. Valor objetivo: A.<br>
 Deuda técnica. Valor objetivo menor a 5 días.<br>
-Ratio de deuda técnica. Valor objetivo menor a 0.5%.<br>
+Ratio de deuda técnica. Valor objetivo menor a 0.6%.<br>
 Cubrimiento de pruebas. Valor objetivo superior al 70%.<br>
 
 ### Objetivo 2: 
