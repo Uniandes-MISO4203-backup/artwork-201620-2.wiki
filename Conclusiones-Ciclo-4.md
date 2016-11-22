@@ -44,6 +44,9 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 
 ## 4. Métricas de proceso
 ### 4.1 Valor ganado
+![](http://i.imgur.com/nTEj9ht.png)
+![](http://i.imgur.com/oHvag0H.png)
+![](http://i.imgur.com/IhGGDsU.png)
 
 ### 4.2 Productividad del Equipo
 
