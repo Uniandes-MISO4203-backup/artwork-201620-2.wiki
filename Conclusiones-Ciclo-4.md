@@ -52,7 +52,15 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ![](http://i.imgur.com/IhGGDsU.png)
 
 ### 4.2 Productividad del Equipo
-5 requerimientos por ciclo.
+La productividad del equipo durante el ciclo 4 fue: <br/>
+
+15 puntos funcionales semanales.
+15 puntos funcionales por cada integrante
+Cada integrante del equipo realiza 3,75 puntos funcionales semanalmanete.
+
+
+Total de puntos funcionales 60.
+
 
 ## 5. Reflexión estrella de mar
 ### 5.1 Reflexión estrella de Carlos Felipe Agudelo
