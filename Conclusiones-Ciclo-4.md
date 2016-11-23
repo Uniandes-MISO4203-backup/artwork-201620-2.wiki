@@ -54,9 +54,14 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 ### 4.2 Productividad del Equipo
 La productividad del equipo durante el ciclo 4 fue: <br/>
 
-15 puntos funcionales semanales.
-15 puntos funcionales por cada integrante
-Cada integrante del equipo realiza 3,75 puntos funcionales semanalmanete.
+#### Semanal:
+* Todo el equipo 15 PF
+* Cada integrante 3.75 PF
+
+####Total del ciclo:
+* Todo el equipo: 60 PF
+* Cada integrante 15PF
+
 
 
 Total de puntos funcionales 60.
