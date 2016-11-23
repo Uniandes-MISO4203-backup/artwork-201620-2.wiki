@@ -55,12 +55,13 @@ Cada integrante del grupo realizó la encuesta para evaluar a sus compañeros y 
 La productividad del equipo durante el ciclo 4 fue: <br/>
 
 #### Por semana:
-* Cada integrante tuvo una productividad de 3.75 PF/Semana
-* Todo el equipo tuvo una productividad de 15 PF/semana
+* **Cada integrante** tuvo una productividad de 3.75 PF/Semana
+* **Todo el equipo** tuvo una productividad de 15 PF/semana
 
 ####Total del ciclo (4 semanas):
-* Todo el equipo tuvo una productividad de 60PF/ciclo
-* Cada integrante tuvo una productividad de 15PF/ciclo
+* **Cada integrante** tuvo una productividad de 15PF/ciclo
+* **Todo el equipo** tuvo una productividad de 60PF/ciclo
+
 
 
 
